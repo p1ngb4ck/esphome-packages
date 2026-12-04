@@ -1,0 +1,5065 @@
+Package: adc-input
+Version: 0+7d692224
+Depends: comp-adc
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8676
+ESPHome-IRAM: 0
+Filename: adc-input_0+7d692224_esp32p4.ipk
+Size: 4570
+SHA256sum: fbaabb53e4b21f6653dce82efe0e5664afa17702bb3f011442e14fa2e21d058e
+Description: ADC input
+
+Package: ads1115
+Version: 0+4af9fc8a
+Depends: comp-ads1115
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8688
+ESPHome-IRAM: 0
+Filename: ads1115_0+4af9fc8a_esp32p4.ipk
+Size: 4638
+SHA256sum: c0c5c09e5f5454c445be93f9d444333d1fd13083fee058d561b7d29d48efa138
+Description: ADS1115
+
+Package: aht20
+Version: 0+1e9b08fc
+Depends: comp-aht10
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8772
+ESPHome-IRAM: 0
+Filename: aht20_0+1e9b08fc_esp32p4.ipk
+Size: 4760
+SHA256sum: 81532d54a913bf18490f99b9ef14fa3ec420d82f47c52903181bdcdf710ea4f4
+Description: AHT10 / AHT20
+
+Package: api-core
+Version: 0+3398e4a1
+Depends: comp-script, lib-lvgl
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 344064
+ESPHome-PSRAM: 363064
+ESPHome-IRAM: 0
+ESPHome-Features: ui=1=Publishing settings page=ui
+Filename: api-core_0+3398e4a1_esp32p4.ipk
+Size: 108350
+SHA256sum: 650227e08d67e179f14e1ea93f794c25b3af989c3ab228936b08f1de8c5709d3
+Description: API core
+
+Package: audio
+Version: 0+7a1025bf
+Depends: comp-audio-devices, comp-script, lib-lvgl
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 167936
+ESPHome-PSRAM: 179040
+ESPHome-IRAM: 0
+ESPHome-Features: ui=1=Settings page and volume=ui
+Filename: audio_0+7a1025bf_esp32p4.ipk
+Size: 61988
+SHA256sum: 95b4ac02be082f8be7aa194b64e5eba7d4620c182707ea4f5f654d1e663d6a8f
+Description: Audio
+
+Package: bh1750
+Version: 0+78021c0b
+Depends: comp-bh1750
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8636
+ESPHome-IRAM: 0
+Filename: bh1750_0+78021c0b_esp32p4.ipk
+Size: 4310
+SHA256sum: cd13b4eb2ae54e0a72461d22992fb9b31b690f757d82429623e1a779471b20a0
+Description: BH1750
+
+Package: bluetooth-ui
+Version: 0+547e36ff
+Depends: bluetooth, ui
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 159744
+ESPHome-PSRAM: 166192
+ESPHome-IRAM: 0
+Filename: bluetooth-ui_0+547e36ff_esp32p4.ipk
+Size: 55298
+SHA256sum: d56bf2af47e3c6cfb3fa24e5edb61bf997032bfb04b857fb7df8a90fc02c37a5
+Description: Bluetooth pairing dialog
+
+Package: bluetooth
+Version: 0+1b39610d
+Depends: comp-bt-offload, comp-script, esp32-hosted
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 53248
+ESPHome-PSRAM: 57324
+ESPHome-IRAM: 0
+ESPHome-Features: ui=1=Settings page=ui;keyboard_layouts=1=Keyboard layouts=keyboard_layouts
+Filename: bluetooth_0+1b39610d_esp32p4.ipk
+Size: 24994
+SHA256sum: 06dc90be9e76b6a098ced050e09d2bbd841051ad3e4b4c41949c91688c41b846
+Description: Bluetooth
+
+Package: bme280
+Version: 0+3047e2fd
+Depends: comp-bme280-i2c
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8928
+ESPHome-IRAM: 0
+Filename: bme280_0+3047e2fd_esp32p4.ipk
+Size: 5320
+SHA256sum: be92bd405ecf7109e969d466c861eb75bfd4f3b797850234ba5e49189075ab42
+Description: BME280
+
+Package: bme680
+Version: 0+4737ee8a
+Depends: comp-bme680
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 12288
+ESPHome-PSRAM: 9056
+ESPHome-IRAM: 0
+Filename: bme680_0+4737ee8a_esp32p4.ipk
+Size: 5634
+SHA256sum: 636946229230659459474a9fcb62019994f7733f16ae5246c13f9ac523e8b444
+Description: BME680
+
+Package: bmp280
+Version: 0+841520f0
+Depends: comp-bmp280-i2c
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8796
+ESPHome-IRAM: 0
+Filename: bmp280_0+841520f0_esp32p4.ipk
+Size: 5028
+SHA256sum: fc97946464d03fb223496b738a2d432bfaa99fdd452ff03d2ed12c5b9fce6680
+Description: BMP280
+
+Package: board-audio-aic3204
+Version: 0+9774e4ee
+Depends: comp-aic3204, comp-audio-port, comp-i2s-audio, audio
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9072
+ESPHome-IRAM: 0
+Filename: board-audio-aic3204_0+9774e4ee_esp32p4.ipk
+Size: 5494
+SHA256sum: 1577e8e38580681945ddbebff295ad9c7f093717f44b40f072db2b15f3ad00d3
+Description: Board audio AIC3204
+
+Package: board-audio-es8156
+Version: 0+5d46fe89
+Depends: comp-audio-port, comp-es8156, comp-i2s-audio, audio
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9068
+ESPHome-IRAM: 0
+Filename: board-audio-es8156_0+5d46fe89_esp32p4.ipk
+Size: 5490
+SHA256sum: 7c2186f504e716ef46ae11196b5c7b5e6181e9f4483ca2ec24e1be22179db459
+Description: Board audio ES8156
+
+Package: board-audio-es8311
+Version: 0+b5464d77
+Depends: comp-audio-port, comp-es8311, comp-i2s-audio, comp-microphone, comp-template, audio
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 24576
+ESPHome-PSRAM: 22884
+ESPHome-IRAM: 0
+ESPHome-Features: ui=1=Settings page=ui
+Filename: board-audio-es8311_0+b5464d77_esp32p4.ipk
+Size: 13392
+SHA256sum: b5ac5e9574fa70340a4fc881ffcc14e4446fa1c43867c674aeff20928f0c5869
+Description: Board audio ES8311
+
+Package: board-audio-es8388
+Version: 0+0270d6a9
+Depends: comp-audio-port, comp-es8388, comp-i2s-audio, comp-microphone, audio
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 16384
+ESPHome-PSRAM: 18100
+ESPHome-IRAM: 0
+Filename: board-audio-es8388_0+0270d6a9_esp32p4.ipk
+Size: 9578
+SHA256sum: fdd1373f4f3d28711eb7e415d74b1a4b74178e1c1c03a0bfdbaeef9ff05ea959
+Description: Board audio ES8388
+
+Package: board-audio-es9038q2m
+Version: 0+f31501bd
+Depends: comp-audio-port, comp-es9038q2m-katana, comp-i2s-audio, audio
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9072
+ESPHome-IRAM: 0
+Filename: board-audio-es9038q2m_0+f31501bd_esp32p4.ipk
+Size: 5756
+SHA256sum: 1a4259e74a427b28d0ec2611c2f7f9759ed4c135c35fa6361389dbc65f917837
+Description: Board audio ES9038Q2M
+
+Package: board-audio-i2s
+Version: 0+f0e6e84d
+Depends: comp-audio-port, comp-i2s-audio, audio
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9008
+ESPHome-IRAM: 0
+Filename: board-audio-i2s_0+f0e6e84d_esp32p4.ipk
+Size: 5120
+SHA256sum: 29583395bab1395917200ceba99cf4cc84ce8e5457841993f0ec3b1b6bf5db14
+Description: Board audio I2S DAC
+
+Package: board-audio-pcm5122
+Version: 0+06d40fa4
+Depends: comp-audio-port, comp-i2s-audio, comp-pcm5122, audio
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9092
+ESPHome-IRAM: 0
+Filename: board-audio-pcm5122_0+06d40fa4_esp32p4.ipk
+Size: 5740
+SHA256sum: 813a1853fdddb3af2f1ad670c8386723ee97c499ff4d656a11955fb68b3be803
+Description: Board audio PCM5122
+
+Package: board-audio-tas2780
+Version: 0+17b9639e
+Depends: comp-audio-port, comp-i2s-audio, comp-tas2780, audio
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9112
+ESPHome-IRAM: 0
+Filename: board-audio-tas2780_0+17b9639e_esp32p4.ipk
+Size: 5652
+SHA256sum: fe339239ccf1edf7b269ef9b7eee1879895efafce00392c2b62af3446c40ed8c
+Description: Board audio TAS2780
+
+Package: board-audio-tas5805m
+Version: 0+e6e58049
+Depends: comp-audio-port, comp-i2s-audio, comp-tas58xx, audio
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 12288
+ESPHome-PSRAM: 9236
+ESPHome-IRAM: 0
+Filename: board-audio-tas5805m_0+e6e58049_esp32p4.ipk
+Size: 6248
+SHA256sum: 256efd55700432e7f40400597d8abbf3fae7d78b38ec3a4f374bb9e51e5ece69
+Description: Board audio TAS5805M
+
+Package: board-audio-tas5825m
+Version: 0+ef3d2179
+Depends: comp-audio-port, comp-i2s-audio, comp-tas58xx, audio
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 12288
+ESPHome-PSRAM: 9236
+ESPHome-IRAM: 0
+Filename: board-audio-tas5825m_0+ef3d2179_esp32p4.ipk
+Size: 6262
+SHA256sum: 3d43e064fa72b90f902a8148e62438b5de0f13e3e0441dc2ad77243072d8827f
+Description: Board audio TAS5825M
+
+Package: bt-audio
+Version: 0+a899cb78
+Depends: comp-audio-port, audio, usb-bluetooth
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 49152
+ESPHome-PSRAM: 51560
+ESPHome-IRAM: 0
+ESPHome-Features: ui=1=Settings page=ui,bluetooth_ui
+Filename: bt-audio_0+a899cb78_esp32p4.ipk
+Size: 24180
+SHA256sum: 7a0ab91b265b0e034070101bff41cefcb2f3654662cb0327f4a9ce7cf87ddb1d
+Description: Bluetooth audio
+
+Package: call-audio
+Version: 0+d2980587
+Depends: comp-resampler, comp-speaker, audio
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 102400
+ESPHome-PSRAM: 104332
+ESPHome-IRAM: 0
+ESPHome-Features: ring_tone=1=Ring tone=codec_flac
+Filename: call-audio_0+d2980587_esp32p4.ipk
+Size: 96010
+SHA256sum: 372c39be4841d759663ba812505685e107d59ee908ac2e16619a817108f19011
+Description: Call audio
+
+Package: camera
+Version: 0+5ca8337e
+Depends: ui
+Architecture: esp32p4
+Section: Apps
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 114688
+ESPHome-PSRAM: 121080
+ESPHome-IRAM: 0
+ESPHome-Features: csi=1=MIPI CSI camera=csi_camera;uvc=1=USB camera (UVC)=usb_uvc;capture=1=Photos and recording=capture;live_stream=1=Live stream (RTSP)=rtsp_server
+Filename: camera_0+5ca8337e_esp32p4.ipk
+Size: 49414
+SHA256sum: ac2bb446be8b333a2caa60b4ea24a58aadef25fd5abc470e4aeba9af0031fccc
+Description: Camera
+
+Package: capture
+Version: 0+6c4f74aa
+Depends: comp-screen-capture, comp-resampler, comp-template
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 28672
+ESPHome-PSRAM: 33616
+ESPHome-IRAM: 0
+ESPHome-Features: sound=1=Sound=audio;relay=1=Media Relay=relay
+Filename: capture_0+6c4f74aa_esp32p4.ipk
+Size: 14646
+SHA256sum: 3cfba08d2a7aa9d5f5dcb3973184cb8c16757ed02da045201bb92c5ba1113843
+Description: Capture
+
+Package: ccs811
+Version: 0+a1fdfd10
+Depends: comp-ccs811
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8780
+ESPHome-IRAM: 0
+Filename: ccs811_0+a1fdfd10_esp32p4.ipk
+Size: 4728
+SHA256sum: 863acdb400f4d9fa3ff946f4c74081f38fe205f8dc76e1ed32485087d8b0b73a
+Description: CCS811
+
+Package: cert-store-ui
+Version: 0+906d47e5
+Depends: cert-store, ui
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 94208
+ESPHome-PSRAM: 100400
+ESPHome-IRAM: 0
+Filename: cert-store-ui_0+906d47e5_esp32p4.ipk
+Size: 40070
+SHA256sum: 58d59b7bd037580bbf85f5fd00135f5f9ced6cab89af224c627709bf84169bd1
+Description: Certificate chooser
+
+Package: cert-store
+Version: 0+d4baacf9
+Depends: comp-cert-store
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4736
+ESPHome-IRAM: 0
+Filename: cert-store_0+d4baacf9_esp32p4.ipk
+Size: 2328
+SHA256sum: fba6b0a206d68dd08bf5a703a8b117a1cd6a5b36c2fb51a31e2e9b463f7e4005
+Description: Certificate store
+
+Package: codec-flac
+Version: 0+8d7c74c8
+Depends: comp-audio-codec-flac
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4308
+ESPHome-IRAM: 0
+Filename: codec-flac_0+8d7c74c8_esp32p4.ipk
+Size: 2136
+SHA256sum: c7a0c1f3cef6f3961ede6785b0c71b0a1b8f8f7736833526b3d95f1a304250d9
+Description: FLAC audio
+
+Package: codec-mp3
+Version: 0+ce48f6e4
+Depends: comp-audio-codec-mp3
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4308
+ESPHome-IRAM: 0
+Filename: codec-mp3_0+ce48f6e4_esp32p4.ipk
+Size: 2146
+SHA256sum: 258f8358b7174a2ac6a8b23c85776a41cc6b5e1913897cec2631ffc5ad76558b
+Description: MP3 audio
+
+Package: codec-opus
+Version: 0+02356dac
+Depends: comp-audio-codec-opus
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4308
+ESPHome-IRAM: 0
+Filename: codec-opus_0+02356dac_esp32p4.ipk
+Size: 2138
+SHA256sum: 7a976c063d84423c6632f95162b4ffb42dcfece80a194b25f5513b9632fd937c
+Description: Opus audio
+
+Package: codec-wav
+Version: 0+b8a28195
+Depends: comp-audio-codec-wav
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4308
+ESPHome-IRAM: 0
+Filename: codec-wav_0+b8a28195_esp32p4.ipk
+Size: 2150
+SHA256sum: f9f92f0335fb7a390cfb08ee148765efa057a1741a46c61a775ec3849eab46b2
+Description: WAV audio
+
+Package: comp-adc
+Version: 0+72b39121
+Depends: comp-voltage-sampler
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8508
+ESPHome-IRAM: 0
+Filename: comp-adc_0+72b39121_esp32p4.ipk
+Size: 3838
+SHA256sum: e87f6c7f3574a680046a02958752c3d07935ce634494f7f7f38c6bc174f598fa
+Description: Component adc
+
+Package: comp-ads1115
+Version: 0+41872c37
+Depends: comp-ads1xxx, comp-voltage-sampler
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8552
+ESPHome-IRAM: 0
+Filename: comp-ads1115_0+41872c37_esp32p4.ipk
+Size: 3488
+SHA256sum: a32e8cdd2cf9682ae849acd8a5a4d87423e61606c2b58be4bd897815d4d22ed8
+Description: Component ads1115
+
+Package: comp-ads1xxx
+Version: 0+845b3cc7
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4212
+ESPHome-IRAM: 0
+Filename: comp-ads1xxx_0+845b3cc7_esp32p4.ipk
+Size: 902
+SHA256sum: fc7fac5822dea5bd2da11188e25da703f06db8b549e2cafc47822bdc9858880d
+Description: Component ads1xxx
+
+Package: comp-aht10
+Version: 0+73350862
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4352
+ESPHome-IRAM: 0
+Filename: comp-aht10_0+73350862_esp32p4.ipk
+Size: 3030
+SHA256sum: ecb75971b1be32aa06fbb607f3c51c964124e6c6641b9d098fe1e676d8023d57
+Description: Component aht10
+
+Package: comp-aic3204
+Version: 0+59e2feff
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4364
+ESPHome-IRAM: 0
+Filename: comp-aic3204_0+59e2feff_esp32p4.ipk
+Size: 2416
+SHA256sum: 9abccc1a316b3db77b74e6e850381fff69e0ae705e966037d5eca62e1f1668c9
+Description: Component aic3204
+
+Package: comp-api
+Version: 0+52ae9c20
+Depends: comp-camera
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 110592
+ESPHome-PSRAM: 110500
+ESPHome-IRAM: 0
+Filename: comp-api_0+52ae9c20_esp32p4.ipk
+Size: 58506
+SHA256sum: 2eb24de7025bd430a3d32c68ae5046076c69a29a5cc59ae52c92f81fed1f4c52
+Description: Component api
+
+Package: comp-audio-adc
+Version: 0+845b3cc7
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4212
+ESPHome-IRAM: 0
+Filename: comp-audio-adc_0+845b3cc7_esp32p4.ipk
+Size: 904
+SHA256sum: af914250b94769495e1c7b5fa32562e3e7d5cdfae073e6e3d46532a9b3d16f3e
+Description: Component audio_adc
+
+Package: comp-audio-codec-flac
+Version: 0+89114c4e
+Depends: lib-micro-flac
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4312
+ESPHome-IRAM: 0
+Filename: comp-audio-codec-flac_0+89114c4e_esp32p4.ipk
+Size: 2046
+SHA256sum: 5436d0cdac16d2f2b0330ff7477205fc0c442850cd8c2dd325db53249f7563e4
+Description: Component audio_codec_flac
+
+Package: comp-audio-codec-mp3
+Version: 0+8ac55848
+Depends: lib-micro-mp3
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4320
+ESPHome-IRAM: 0
+Filename: comp-audio-codec-mp3_0+8ac55848_esp32p4.ipk
+Size: 2126
+SHA256sum: b36b251ba3db573677e46756dd6c0b58a7ad86b92a113629ddf933cd31fcc853
+Description: Component audio_codec_mp3
+
+Package: comp-audio-codec-opus
+Version: 0+6ef9b98b
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4392
+ESPHome-IRAM: 0
+Filename: comp-audio-codec-opus_0+6ef9b98b_esp32p4.ipk
+Size: 2600
+SHA256sum: a68592da1c6258098ae90f8dfca7be680c224dab0493a0ad78fca05730d6ca5a
+Description: Component audio_codec_opus
+
+Package: comp-audio-codec-wav
+Version: 0+ccd8bd1d
+Depends: lib-micro-wav
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4304
+ESPHome-IRAM: 0
+Filename: comp-audio-codec-wav_0+ccd8bd1d_esp32p4.ipk
+Size: 1926
+SHA256sum: efe954ac6b92ad9fd8bb34853cbc66955a7dd852a444293f930f3926790aaed1
+Description: Component audio_codec_wav
+
+Package: comp-audio-devices
+Version: 0+e6f664bc
+Depends: lib-src
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 24576
+ESPHome-PSRAM: 25604
+ESPHome-IRAM: 0
+Filename: comp-audio-devices_0+e6f664bc_esp32p4.ipk
+Size: 14214
+SHA256sum: a4e542933ca3931eb46c129385ad6d0850247ff10a8683ad0d61d0c961c2f42d
+Description: Component audio_devices
+
+Package: comp-audio-port
+Version: 0+7690b795
+Depends: comp-audio-devices
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4424
+ESPHome-IRAM: 0
+Filename: comp-audio-port_0+7690b795_esp32p4.ipk
+Size: 2256
+SHA256sum: 023f7d685d425c3146ffe8eb950353bc2d789e1023085c867ad1bf56662026bc
+Description: Component audio_port
+
+Package: comp-avi
+Version: 0+16ec96c7
+Depends: lib-src, comp-lvgl
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 40960
+ESPHome-PSRAM: 37920
+ESPHome-IRAM: 0
+Filename: comp-avi_0+16ec96c7_esp32p4.ipk
+Size: 22982
+SHA256sum: 60c3285c8804899a2a8d6a63f02a5c92350a9636b8a55efdd99ff921461f50f2
+Description: Component avi
+
+Package: comp-bh1750
+Version: 0+a3d6bbd1
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4356
+ESPHome-IRAM: 0
+Filename: comp-bh1750_0+a3d6bbd1_esp32p4.ipk
+Size: 2994
+SHA256sum: f5f079678621b6a4d17faee45f4429b2513140aaaf817933b33de3d78cf744a0
+Description: Component bh1750
+
+Package: comp-bme280-base
+Version: 0+2575455b
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8420
+ESPHome-IRAM: 0
+Filename: comp-bme280-base_0+2575455b_esp32p4.ipk
+Size: 4048
+SHA256sum: a7c626614691dd0e6c32910dab409e8374f1467ddffce0ea02e19c11a0048346
+Description: Component bme280_base
+
+Package: comp-bme280-i2c
+Version: 0+612a697d
+Depends: comp-bme280-base
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4316
+ESPHome-IRAM: 0
+Filename: comp-bme280-i2c_0+612a697d_esp32p4.ipk
+Size: 1784
+SHA256sum: 08e954aa5461bf5c09a3232e4b0b9fdf23c7024eb18b7daca5f06f112910f73f
+Description: Component bme280_i2c
+
+Package: comp-bme680
+Version: 0+a9efbba4
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8492
+ESPHome-IRAM: 0
+Filename: comp-bme680_0+a9efbba4_esp32p4.ipk
+Size: 4756
+SHA256sum: cb792b382e57d059e5a1718733dcd814fb97b6f10cc0fbe6cce0190f54a2b3b7
+Description: Component bme680
+
+Package: comp-bmp280-base
+Version: 0+38855547
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8408
+ESPHome-IRAM: 0
+Filename: comp-bmp280-base_0+38855547_esp32p4.ipk
+Size: 3600
+SHA256sum: ecbcba87bdba57b4980753a9bfb2cc1c227bab97dfdd720664ca067f6f768153
+Description: Component bmp280_base
+
+Package: comp-bmp280-i2c
+Version: 0+a38d5cac
+Depends: comp-bmp280-base
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4316
+ESPHome-IRAM: 0
+Filename: comp-bmp280-i2c_0+a38d5cac_esp32p4.ipk
+Size: 1780
+SHA256sum: 3777f8996391223410f5ce0ef4299fb766eb0bdfe76c510ff2cd9de04aee146f
+Description: Component bmp280_i2c
+
+Package: comp-boot-announce
+Version: 0+5eca9c2c
+Depends: comp-udp
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4396
+ESPHome-IRAM: 0
+Filename: comp-boot-announce_0+5eca9c2c_esp32p4.ipk
+Size: 2918
+SHA256sum: b930813d6bfe415eb2907f4e6fd9cc8e9c073b631e015e7b3e07daee31a5e5ac
+Description: Component boot_announce
+
+Package: comp-browser
+Version: 0+845b3cc7
+Depends: comp-remote-desktop
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4212
+ESPHome-IRAM: 0
+Filename: comp-browser_0+845b3cc7_esp32p4.ipk
+Size: 920
+SHA256sum: d423106dd58090391f39fad6c5176e3ba8ea6cc7e9d30058fa32862aa96aed11
+Description: Component browser
+
+Package: comp-bt-host
+Version: 0+d2f8f1d6
+Depends: lib-src
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8536
+ESPHome-IRAM: 0
+Filename: comp-bt-host_0+d2f8f1d6_esp32p4.ipk
+Size: 4634
+SHA256sum: 62d5fe9c163544a42934dd2e5d150dca33a29f88328d76cda7c36b863acc5422
+Description: Component bt_host
+
+Package: comp-bt-offload
+Version: 0+3677e393
+Depends: comp-bt-host, comp-esp32-hosted, comp-hid
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 49152
+ESPHome-PSRAM: 47324
+ESPHome-IRAM: 0
+Filename: comp-bt-offload_0+3677e393_esp32p4.ipk
+Size: 27096
+SHA256sum: 6021428ece7357ef9eb5829a43d197f34e27777f65464afb798e29e624e0b52f
+Description: Component bt_offload
+
+Package: comp-bytebuffer
+Version: 0+845b3cc7
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4212
+ESPHome-IRAM: 0
+Filename: comp-bytebuffer_0+845b3cc7_esp32p4.ipk
+Size: 906
+SHA256sum: fd927b1c55e51e44fe5d9bf2477721d3c849442f933eb23693ca37f9b093e91c
+Description: Component bytebuffer
+
+Package: comp-camera
+Version: 0+ea7e6998
+Depends: lib-espressif--esp-h264, lib-src
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8612
+ESPHome-IRAM: 0
+Filename: comp-camera_0+ea7e6998_esp32p4.ipk
+Size: 3694
+SHA256sum: 3dc4c8a9ecfef911e594871e633a94c110ac139f2b4a86a7ff059a1bd75d05cb
+Description: Component camera
+
+Package: comp-ccs811
+Version: 0+32c155a3
+Depends: lib-src
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8496
+ESPHome-IRAM: 0
+Filename: comp-ccs811_0+32c155a3_esp32p4.ipk
+Size: 3980
+SHA256sum: 72d41725982fddb5519671902f9d8eb8045a64cd03126b06d3e67dee4dc7b35f
+Description: Component ccs811
+
+Package: comp-cert-store
+Version: 0+44e62181
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 16384
+ESPHome-PSRAM: 17064
+ESPHome-IRAM: 0
+Filename: comp-cert-store_0+44e62181_esp32p4.ipk
+Size: 9710
+SHA256sum: daf0bbcb25a8413d2bf9c7df3ec9e38b4d2bde7e2a1d55eedf9b2b6fb73c22c6
+Description: Component cert_store
+
+Package: comp-debug
+Version: 0+90d90248
+Depends: lib-src
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 12288
+ESPHome-PSRAM: 8736
+ESPHome-IRAM: 0
+Filename: comp-debug_0+90d90248_esp32p4.ipk
+Size: 5508
+SHA256sum: 028ed4b13cabad94b2f9af78f701fafdf77c73ef6970ece8f83f13b3b38e3150
+Description: Component debug
+
+Package: comp-display
+Version: 0+845b3cc7
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4212
+ESPHome-IRAM: 0
+Filename: comp-display_0+845b3cc7_esp32p4.ipk
+Size: 912
+SHA256sum: e8c9ba9efdfe49de6fe4d863344dc6d64bd1ee422b986445d6e6cbe9614bab13
+Description: Platforms of display: light
+
+Package: comp-emulator
+Version: 0+42b56db0
+Depends: comp-lvgl, lib-vfs
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 40960
+ESPHome-PSRAM: 42388
+ESPHome-IRAM: 0
+Filename: comp-emulator_0+42b56db0_esp32p4.ipk
+Size: 24032
+SHA256sum: 39eb60d24be169c53ba2fa0534e62527cbd398fe3c87a86dc6542ac16ea1011c
+Description: Component emulator
+
+Package: comp-ens160-base
+Version: 0+de328f97
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8444
+ESPHome-IRAM: 0
+Filename: comp-ens160-base_0+de328f97_esp32p4.ipk
+Size: 3276
+SHA256sum: 6932812ae1b5092679066a0865b74ea18b6ac27abea88cc68748fc524f1d634c
+Description: Component ens160_base
+
+Package: comp-ens160-i2c
+Version: 0+189af20b
+Depends: comp-ens160-base
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4316
+ESPHome-IRAM: 0
+Filename: comp-ens160-i2c_0+189af20b_esp32p4.ipk
+Size: 1768
+SHA256sum: a482e5076978db9463e74798a3c3a4398aabf99792f296eff881f833718e6dd1
+Description: Component ens160_i2c
+
+Package: comp-es7210
+Version: 0+21f7204a
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4360
+ESPHome-IRAM: 0
+Filename: comp-es7210_0+21f7204a_esp32p4.ipk
+Size: 3038
+SHA256sum: fd7ee56fb73676de16e1f1a732aa2b05e2683c47bc38c1669b65ebf4544c1e94
+Description: Component es7210
+
+Package: comp-es7243
+Version: 0+9ffd3f3d
+Depends: comp-i2s-audio
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4356
+ESPHome-IRAM: 0
+Filename: comp-es7243_0+9ffd3f3d_esp32p4.ipk
+Size: 2216
+SHA256sum: 27097834241310d1562ac9032d49c1ba1ede47e8f51aec55a526c33386dd6e30
+Description: Component es7243
+
+Package: comp-es7243e
+Version: 0+6c16f188
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4328
+ESPHome-IRAM: 0
+Filename: comp-es7243e_0+6c16f188_esp32p4.ipk
+Size: 1976
+SHA256sum: b7a543d00a1bdfe044c37f831429f964850c7fce3126df91e172024ed14b851b
+Description: Component es7243e
+
+Package: comp-es8156
+Version: 0+09b8c7f1
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4352
+ESPHome-IRAM: 0
+Filename: comp-es8156_0+09b8c7f1_esp32p4.ipk
+Size: 1920
+SHA256sum: 6d91677df26b6f93f557b5b341837d25cd4542eb478a260e07ddaa7d9c8c19cc
+Description: Component es8156
+
+Package: comp-es8311
+Version: 0+eabcfab4
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8492
+ESPHome-IRAM: 0
+Filename: comp-es8311_0+eabcfab4_esp32p4.ipk
+Size: 3416
+SHA256sum: d30eccb939d845a7ceab33e859a07ee97dbcd6eb8deb5a83a2313adf7952b084
+Description: Component es8311
+
+Package: comp-es8388
+Version: 0+048a8fb9
+Depends: lib-src
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8500
+ESPHome-IRAM: 0
+Filename: comp-es8388_0+048a8fb9_esp32p4.ipk
+Size: 3438
+SHA256sum: e8625691b55b36d199d68567ca274e2eac06114b4b1bb7331b86b7e5b6709b80
+Description: Component es8388
+
+Package: comp-es9038q2m-katana
+Version: 0+c72b82bb
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4380
+ESPHome-IRAM: 0
+Filename: comp-es9038q2m-katana_0+c72b82bb_esp32p4.ipk
+Size: 2736
+SHA256sum: 924060d12358c8bd25b37117bfa17472428ad4a25e795cc8d0000adda3a90e4b
+Description: Component es9038q2m_katana
+
+Package: comp-esp32-hosted
+Version: 0+4c7ff440
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 53248
+ESPHome-PSRAM: 55904
+ESPHome-IRAM: 0
+Filename: comp-esp32-hosted_0+4c7ff440_esp32p4.ipk
+Size: 30704
+SHA256sum: e210031093915aa80cec57aee63cdb8046233e51564c81e9c49f25396fdd1ea1
+Description: Component esp32_hosted
+
+Package: comp-esp32-rmt-led-strip
+Version: 0+bf9cc006
+Depends: lib-src
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8520
+ESPHome-IRAM: 0
+Filename: comp-esp32-rmt-led-strip_0+bf9cc006_esp32p4.ipk
+Size: 3628
+SHA256sum: db1536560dc39f5fc402673cc6a33057b98f13e0d7ffdc6f21e9de7ad0bd911d
+Description: Component esp32_rmt_led_strip
+
+Package: comp-ethernet
+Version: 0+74756b17
+Depends: ; lib-dp83848, lib-ip101, lib-ksz80xx, lib-lan867x, lib-lan87xx, lib-rtl8201
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 24576
+ESPHome-PSRAM: 21236
+ESPHome-IRAM: 0
+Filename: comp-ethernet_0+74756b17_esp32p4.ipk
+Size: 12232
+SHA256sum: f24b4d579948b42ae73675abc8fd08408fed4a6434907523d51f74d2ac21d4ab
+Description: Component ethernet
+
+Package: comp-fixed-containers
+Version: 0+845b3cc7
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4212
+ESPHome-IRAM: 0
+Filename: comp-fixed-containers_0+845b3cc7_esp32p4.ipk
+Size: 918
+SHA256sum: bb383011bbef92268c88737c0cc00cc4a6ef816abdf6be1c8b3f3b4591504bdb
+Description: Component fixed_containers
+
+Package: comp-font
+Version: 0+9260d162
+Depends: comp-unicode, lib-lvgl
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4280
+ESPHome-IRAM: 0
+Filename: comp-font_0+9260d162_esp32p4.ipk
+Size: 2792
+SHA256sum: bda4956ceb813874c27c9abd5978e702a26154d8504acc519737646ee9c515c0
+Description: Component font
+
+Package: comp-ft5x06
+Version: 0+724c47b1
+Depends: comp-touchscreen
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4344
+ESPHome-IRAM: 0
+Filename: comp-ft5x06_0+724c47b1_esp32p4.ipk
+Size: 2974
+SHA256sum: 896e0bad0b5dd96919b90e8b28736afe59cb671d0ad2b2be94b0b8062ebf4723
+Description: Platforms of ft5x06: touchscreen
+
+Package: comp-ftp-client
+Version: 0+d113b4a9
+Depends: comp-network-shares, comp-cert-store
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 28672
+ESPHome-PSRAM: 29696
+ESPHome-IRAM: 0
+Filename: comp-ftp-client_0+d113b4a9_esp32p4.ipk
+Size: 15658
+SHA256sum: 8b3926a7aaed6a7a71354e0a1437090aaba579f01b17e00066b64451785de311
+Description: Component ftp_client
+
+Package: comp-ftp-server
+Version: 0+40ac383d
+Depends: comp-media-player-queue, comp-network-services, comp-cert-store
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 28672
+ESPHome-PSRAM: 29340
+ESPHome-IRAM: 0
+Filename: comp-ftp-server_0+40ac383d_esp32p4.ipk
+Size: 14778
+SHA256sum: a2af7ea4c9e1b6667aefa1b799c83d6ae62354fcea3b663d5008ca85eed44047
+Description: Component ftp_server
+
+Package: comp-gpio
+Version: 0+bb29c5d5
+Depends: lib-src
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4488
+ESPHome-IRAM: 0
+Filename: comp-gpio_0+bb29c5d5_esp32p4.ipk
+Size: 2842
+SHA256sum: 8e4a11ffc10b6a92b827590232cbe76978d913ee50a0b82fdf872f21ddbabda5
+Description: Platforms of gpio: binary_sensor, switch
+
+Package: comp-gsl3680
+Version: 0+afb1bdbc
+Depends: comp-touchscreen
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 61440
+ESPHome-PSRAM: 68308
+ESPHome-IRAM: 0
+Filename: comp-gsl3680_0+afb1bdbc_esp32p4.ipk
+Size: 33876
+SHA256sum: de4c79c18c357e08f26cd4ece063359c540f50b22a55abae08235dbf2da3c263
+Description: Component gsl3680
+
+Package: comp-gt911
+Version: 0+2558beec
+Depends: comp-touchscreen
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4344
+ESPHome-IRAM: 0
+Filename: comp-gt911_0+2558beec_esp32p4.ipk
+Size: 3068
+SHA256sum: f768c7f397095f3401da6d4a8a1755d006d92986e12f0adff7070e7b79f773bb
+Description: Platforms of gt911: touchscreen
+
+Package: comp-hdc1080
+Version: 0+b2ced65a
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4336
+ESPHome-IRAM: 0
+Filename: comp-hdc1080_0+b2ced65a_esp32p4.ipk
+Size: 2474
+SHA256sum: 3f4e73a61caeba55e06073121d01260dfedeef328113b700ff6db3eea8d1786d
+Description: Component hdc1080
+
+Package: comp-hid
+Version: 0+bec284c2
+Depends: comp-key-provider
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 135168
+ESPHome-PSRAM: 134924
+ESPHome-IRAM: 0
+Filename: comp-hid_0+bec284c2_esp32p4.ipk
+Size: 57702
+SHA256sum: 79314619f9b9098f24cc7828883d64e4b392a58ebb34f42433fd5607cec38d4f
+Description: Component hid
+
+Package: comp-hmac-sha256
+Version: 0+c494b160
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4252
+ESPHome-IRAM: 0
+Filename: comp-hmac-sha256_0+c494b160_esp32p4.ipk
+Size: 1472
+SHA256sum: 14503d2f7b40bdcaa2e290a5e64b9d8d5a5b56e404ff1e74a5d101779629a376
+Description: Component hmac_sha256
+
+Package: comp-homeassistant
+Version: 0+7570599b
+Depends: comp-api
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4316
+ESPHome-IRAM: 0
+Filename: comp-homeassistant_0+7570599b_esp32p4.ipk
+Size: 1794
+SHA256sum: 01594e05d4e04096da9258dfe4f92848699ea129a74292cd3509a189c4fd7fd7
+Description: Component homeassistant
+
+Package: comp-htu21d
+Version: 0+32f2406a
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4360
+ESPHome-IRAM: 0
+Filename: comp-htu21d_0+32f2406a_esp32p4.ipk
+Size: 2860
+SHA256sum: 078a0cefc019001165f5dd7e2778c291ba40fd428c65b10822d9a50a9b822a80
+Description: Component htu21d
+
+Package: comp-i2c-device
+Version: 0+44984207
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4284
+ESPHome-IRAM: 0
+Filename: comp-i2c-device_0+44984207_esp32p4.ipk
+Size: 1378
+SHA256sum: 397b74ba578fc1b07f579133f032c500b9ac8c1881b571c227da1bbae019dd0b
+Description: Component i2c_device
+
+Package: comp-i2s-audio
+Version: 0+b70e423f
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 24576
+ESPHome-PSRAM: 25976
+ESPHome-IRAM: 0
+Filename: comp-i2s-audio_0+b70e423f_esp32p4.ipk
+Size: 14678
+SHA256sum: 777832ee4b92ab3265c6ae33fbee6a752c8b817d27c5b2a84512ea8fd652f48b
+Description: Component i2s_audio
+
+Package: comp-ina219
+Version: 0+25fd25cc
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4336
+ESPHome-IRAM: 0
+Filename: comp-ina219_0+25fd25cc_esp32p4.ipk
+Size: 3154
+SHA256sum: 574bd8ba96be24532886b56e7bf75902fe879b090e79a22266072a2cb4728c04
+Description: Component ina219
+
+Package: comp-ina226
+Version: 0+d271ac3a
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4332
+ESPHome-IRAM: 0
+Filename: comp-ina226_0+d271ac3a_esp32p4.ipk
+Size: 2720
+SHA256sum: a59f1ca2e3f197f99a991689aed44b23c34c2002c04dadea84341df748b109aa
+Description: Component ina226
+
+Package: comp-internal-temperature
+Version: 0+229d4938
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4328
+ESPHome-IRAM: 0
+Filename: comp-internal-temperature_0+229d4938_esp32p4.ipk
+Size: 2136
+SHA256sum: 4c7e03e9ea27229b7fe66c01c9b514bb58532c117a33155836485a02258cb064
+Description: Component internal_temperature
+
+Package: comp-interval
+Version: 0+037a8cc3
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4212
+ESPHome-IRAM: 0
+Filename: comp-interval_0+037a8cc3_esp32p4.ipk
+Size: 902
+SHA256sum: 86b94e167f9d75c9907d7d07c1f91b243d0837f282ec045b4714b255d86a90ae
+Description: Component interval
+
+Package: comp-ir-remotes
+Version: 0+297c88ca
+Depends: comp-hid
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 40960
+ESPHome-PSRAM: 38048
+ESPHome-IRAM: 0
+Filename: comp-ir-remotes_0+297c88ca_esp32p4.ipk
+Size: 21426
+SHA256sum: 7a53d4ea7c9547693058f2480160dea5ed48d2c82c90095e51a28184e5cff98b
+Description: Component ir_remotes
+
+Package: comp-irtoy
+Version: 0+6143334f
+Depends: comp-usb-uart
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8544
+ESPHome-IRAM: 0
+Filename: comp-irtoy_0+6143334f_esp32p4.ipk
+Size: 4632
+SHA256sum: 638abef84b7b75528d183fa39045de78667eb6cf03e3f100cde19940e63286c1
+Description: Component irtoy
+
+Package: comp-key-provider
+Version: 0+2bedb73b
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4228
+ESPHome-IRAM: 0
+Filename: comp-key-provider_0+2bedb73b_esp32p4.ipk
+Size: 1186
+SHA256sum: be15c7c3e460eeee2c4138321757b8089820a19d648bd7dcbde6405e8b5a6e1a
+Description: Component key_provider
+
+Package: comp-keyboard-layouts
+Version: 0+32fe39ff
+Depends: comp-hid, comp-relay-link, lib-src
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 36864
+ESPHome-PSRAM: 37644
+ESPHome-IRAM: 0
+Filename: comp-keyboard-layouts_0+32fe39ff_esp32p4.ipk
+Size: 20128
+SHA256sum: 4377fa7f9454084b98857fb3e267f1e5d7f5ebbd97591eca554f7074b4bf26fe
+Description: Component keyboard_layouts
+
+Package: comp-ledc
+Version: 0+7f2b23a1
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8532
+ESPHome-IRAM: 0
+Filename: comp-ledc_0+7f2b23a1_esp32p4.ipk
+Size: 3446
+SHA256sum: 67c5526f924629b5dd82a3df2e74523c08bf920accdbf5438c076ee687fdc4d1
+Description: Component ledc
+
+Package: comp-ltr390
+Version: 0+bd947e0f
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4344
+ESPHome-IRAM: 0
+Filename: comp-ltr390_0+bd947e0f_esp32p4.ipk
+Size: 2944
+SHA256sum: 43fbc7444e6baa00e8dfae3b18f0cc461af361cacd772a2e6ee0cef8fa6c1c89
+Description: Component ltr390
+
+Package: comp-lvgl
+Version: 0+886ef5e4
+Depends: lib-lvgl, comp-hid
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 90112
+ESPHome-PSRAM: 89440
+ESPHome-IRAM: 0
+Filename: comp-lvgl_0+886ef5e4_esp32p4.ipk
+Size: 50672
+SHA256sum: 9b019046d167541046b1d23eaf5b1d0c93b3b259f8b81768332879c969f9b99b
+Description: Component lvgl
+
+Package: comp-max44009
+Version: 0+2cfa5a88
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4368
+ESPHome-IRAM: 0
+Filename: comp-max44009_0+2cfa5a88_esp32p4.ipk
+Size: 2498
+SHA256sum: 15eb30fe98e5b479e86c388fc71313cb5d1097f8f11e84d6d60e1faf3da92352
+Description: Component max44009
+
+Package: comp-media-player-controls
+Version: 0+ebf69998
+Depends: comp-lvgl, comp-media-player-pictures
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 28672
+ESPHome-PSRAM: 29568
+ESPHome-IRAM: 0
+Filename: comp-media-player-controls_0+ebf69998_esp32p4.ipk
+Size: 16654
+SHA256sum: 1fcb7721a45c9ea1c46b7322897eeff980b4dca1b3fdfd270a4f30efa97f5647
+Description: Component media_player_controls
+
+Package: comp-media-player-extended-api
+Version: 0+fe3e0ede
+Depends: comp-media-player-queue, lib-lvgl
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 16384
+ESPHome-PSRAM: 17072
+ESPHome-IRAM: 0
+Filename: comp-media-player-extended-api_0+fe3e0ede_esp32p4.ipk
+Size: 9484
+SHA256sum: ec0218b44b134674568486d838d02bc7d56de665e2e1edbd87b6783cf037dd32
+Description: Component media_player_extended_api
+
+Package: comp-media-player-pictures
+Version: 0+99082406
+Depends: comp-media-player-queue, comp-online-image
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 20480
+ESPHome-PSRAM: 21044
+ESPHome-IRAM: 0
+Filename: comp-media-player-pictures_0+99082406_esp32p4.ipk
+Size: 10434
+SHA256sum: be8addbeb047c4c24cd11ae00741b23abccf958e2f7b12d60402188f32c0540e
+Description: Component media_player_pictures
+
+Package: comp-media-player-queue
+Version: 0+10712777
+Depends: comp-relay-link, lib-src
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 16384
+ESPHome-PSRAM: 16832
+ESPHome-IRAM: 0
+Filename: comp-media-player-queue_0+10712777_esp32p4.ipk
+Size: 8638
+SHA256sum: dce5ed357404494ea8ba7f52f9020493522ac0ad566e76769148132b6682d017
+Description: Component media_player_queue
+
+Package: comp-messenger
+Version: 0+14ca9c3b
+Depends: comp-camera, comp-mtproto, comp-runtime-image, comp-microphone
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 131072
+ESPHome-PSRAM: 129128
+ESPHome-IRAM: 0
+Filename: comp-messenger_0+14ca9c3b_esp32p4.ipk
+Size: 74010
+SHA256sum: bb6c96b4127e4fc4b8595598b534ff248b6847c8a269b874a83d864be6a36076
+Description: Component messenger
+
+Package: comp-micro-wake-word
+Version: 0+2176b6c8
+Depends: comp-microphone, lib-esp-micro-speech-fe, lib-esp-tflite-micro
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 24576
+ESPHome-PSRAM: 25596
+ESPHome-IRAM: 0
+Filename: comp-micro-wake-word_0+2176b6c8_esp32p4.ipk
+Size: 13530
+SHA256sum: ffd8d628bf7496163be57b0496f586d9227696a77f11be959aa7fb58f2cde46f
+Description: Component micro_wake_word
+
+Package: comp-microphone
+Version: 0+db097d9a
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4264
+ESPHome-IRAM: 0
+Filename: comp-microphone_0+db097d9a_esp32p4.ipk
+Size: 2176
+SHA256sum: f4698f9573d449a11c7170f57ab31e4ed7fc3641fa397255ca7e32ab1e20d361
+Description: Component microphone
+
+Package: comp-mipi-csi
+Version: 0+5b394826
+Depends: comp-camera, lib-esp-video, comp-lvgl
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 24576
+ESPHome-PSRAM: 25700
+ESPHome-IRAM: 0
+Filename: comp-mipi-csi_0+5b394826_esp32p4.ipk
+Size: 14246
+SHA256sum: 3a243f8f012033c70c718a5a58367ee352f8844795f577898bf4004fdfa6317f
+Description: Component mipi_csi
+
+Package: comp-mipi-dsi
+Version: 0+e9484d7f
+Depends: lib-esp-lcd
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 16384
+ESPHome-PSRAM: 16968
+ESPHome-IRAM: 0
+Filename: comp-mipi-dsi_0+e9484d7f_esp32p4.ipk
+Size: 10558
+SHA256sum: b293991990655a4a812b01d1f8b85b50c5874dba10fb26bcc991baa27469d381
+Description: Component mipi_dsi
+
+Package: comp-monochromatic
+Version: 0+845b3cc7
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4212
+ESPHome-IRAM: 0
+Filename: comp-monochromatic_0+845b3cc7_esp32p4.ipk
+Size: 908
+SHA256sum: 790ffee74f95e9758f6cb8fffb74d33d88715ff61e3a8ca8e6c5bc49b23ab4a3
+Description: Component monochromatic
+
+Package: comp-mpu6050
+Version: 0+a67b23fc
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4336
+ESPHome-IRAM: 0
+Filename: comp-mpu6050_0+a67b23fc_esp32p4.ipk
+Size: 2720
+SHA256sum: e8f687ba309608eaf1e337f1651d989f00575c3a90c80b049c8151a99934e766
+Description: Component mpu6050
+
+Package: comp-mtproto
+Version: 0+01ba1878
+Depends: lib-vfs
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 126976
+ESPHome-PSRAM: 124084
+ESPHome-IRAM: 0
+Filename: comp-mtproto_0+01ba1878_esp32p4.ipk
+Size: 59352
+SHA256sum: e9114126d81ae789103b1f9fc855340877ed5f18b2e818aee762b636eff75055
+Description: Component mtproto
+
+Package: comp-network-services
+Version: 0+b34fbd71
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4280
+ESPHome-IRAM: 0
+Filename: comp-network-services_0+b34fbd71_esp32p4.ipk
+Size: 1274
+SHA256sum: e44af5e3a9dfb628ed8dad7a68bd7372af4a0e1ba8607670a8f8d487904d82fb
+Description: Component network_services
+
+Package: comp-network-shares
+Version: 0+977cad05
+Depends: comp-media-player-queue
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8524
+ESPHome-IRAM: 0
+Filename: comp-network-shares_0+977cad05_esp32p4.ipk
+Size: 5212
+SHA256sum: 4d79f0f9efa6f38635b4ed83892cc5e3a53b3718c079dcd6b15003f0ccb9bef5
+Description: Component network_shares
+
+Package: comp-nfs-client
+Version: 0+222d7ec4
+Depends: comp-network-shares
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 36864
+ESPHome-PSRAM: 33772
+ESPHome-IRAM: 0
+Filename: comp-nfs-client_0+222d7ec4_esp32p4.ipk
+Size: 19338
+SHA256sum: 1c0a48dabc4c714e5a1f6d26c1b78705dcdfd7961201f0bc184288c12a339bf2
+Description: Component nfs_client
+
+Package: comp-online-image
+Version: 0+18ee12ec
+Depends: comp-runtime-image
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 20480
+ESPHome-PSRAM: 21028
+ESPHome-IRAM: 0
+Filename: comp-online-image_0+18ee12ec_esp32p4.ipk
+Size: 10700
+SHA256sum: e5b17d7b9c52eeea9d88841c8bb17d2c562bbd5f51a8d4e86f53de25990bb85b
+Description: Component online_image
+
+Package: comp-pcm1863
+Version: 0+8d8919eb
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4368
+ESPHome-IRAM: 0
+Filename: comp-pcm1863_0+8d8919eb_esp32p4.ipk
+Size: 2368
+SHA256sum: fbd0464d59232783e5e254fae17925908fdd770d98d58eb9f44a74a180cff5bd
+Description: Component pcm1863
+
+Package: comp-pcm5122
+Version: 0+56dd35a9
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4416
+ESPHome-IRAM: 0
+Filename: comp-pcm5122_0+56dd35a9_esp32p4.ipk
+Size: 3022
+SHA256sum: d3d7fcd953369f85a0636eb4e6c806804be964e44d849781bb230d71922785eb
+Description: Component pcm5122
+
+Package: comp-pulse-counter
+Version: 0+eb8d6140
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8544
+ESPHome-IRAM: 0
+Filename: comp-pulse-counter_0+eb8d6140_esp32p4.ipk
+Size: 3822
+SHA256sum: 8cf96046c5d89d3ea401d7bdeb8cb60e4bcab4154e4ea9201c55af45c340ecc8
+Description: Component pulse_counter
+
+Package: comp-qmc5883l
+Version: 0+9357ad5b
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 4384
+ESPHome-IRAM: 0
+Filename: comp-qmc5883l_0+9357ad5b_esp32p4.ipk
+Size: 3344
+SHA256sum: 7b446403b3f6b7c1c566f1d9ba3b1d28c935a0beb64523b33b19f6afb085c9d2
+Description: Component qmc5883l
+
+Package: comp-relay-link
+Version: 0+20684fc2
+Depends: comp-fixed-containers
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 28672
+ESPHome-PSRAM: 29416
+ESPHome-IRAM: 0
+Filename: comp-relay-link_0+20684fc2_esp32p4.ipk
+Size: 17370
+SHA256sum: 6f772c8a23bb8242236b4463a3fb04d6bcf6c31b0ac5dd097990ae551315f399
+Description: Component relay_link
+
+Package: comp-remote-desktop
+Version: 0+280e428a
+Depends: comp-lvgl, comp-usb-host, lib-src, lib-vfs
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 73728
+ESPHome-PSRAM: 75340
+ESPHome-IRAM: 0
+Filename: comp-remote-desktop_0+280e428a_esp32p4.ipk
+Size: 46412
+SHA256sum: aae78c3d3a26cfe78eb4ab06e044ea47a2b6b9a1775953720628281f8d95f117
+Description: Component remote_desktop
+
+Package: comp-resampler
+Version: 0+1f022fc1
+Depends: comp-audio-devices, comp-microphone, lib-dl-lib-esp-audio-pr
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 36864
+ESPHome-PSRAM: 38440
+ESPHome-IRAM: 0
+Filename: comp-resampler_0+1f022fc1_esp32p4.ipk
+Size: 20756
+SHA256sum: 2f71707f186457fdf8774e45bc5e55079f782dc8134268aed2b05a526e9c8de3
+Description: Platforms of resampler: microphone, select, speaker
+
+Package: comp-rgb
+Version: 0+845b3cc7
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4212
+ESPHome-IRAM: 0
+Filename: comp-rgb_0+845b3cc7_esp32p4.ipk
+Size: 894
+SHA256sum: f670becc0d11abe6a71e5e3d5c7f0660fa6a8f02c6de26e7025d4d40ff736be3
+Description: Component rgb
+
+Package: comp-rgbw
+Version: 0+845b3cc7
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4212
+ESPHome-IRAM: 0
+Filename: comp-rgbw_0+845b3cc7_esp32p4.ipk
+Size: 898
+SHA256sum: ceaad67c134a39f813fc11a276fb45b74c57e0108e7995510c40bed0a19dcb30
+Description: Component rgbw
+
+Package: comp-rtsp-server
+Version: 0+d944b726
+Depends: comp-camera
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 16384
+ESPHome-PSRAM: 12788
+ESPHome-IRAM: 0
+Filename: comp-rtsp-server_0+d944b726_esp32p4.ipk
+Size: 8850
+SHA256sum: 91b974559b02a863882302d0a5504b6b1fcc0a6a80b3d9c08165fdee715fd825
+Description: Component rtsp_server
+
+Package: comp-runtime-image
+Version: 0+4e05f5a7
+Depends: lib-pngle
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 20480
+ESPHome-PSRAM: 17132
+ESPHome-IRAM: 0
+Filename: comp-runtime-image_0+4e05f5a7_esp32p4.ipk
+Size: 10842
+SHA256sum: 7670fe98aabfcc6ce97430b1d171653a32e9f39b0742eee57afcf1ba0c58c679
+Description: Component runtime_image
+
+Package: comp-runtime-language
+Version: 0+58a405a0
+Depends: lib-lvgl
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 20480
+ESPHome-PSRAM: 21068
+ESPHome-IRAM: 0
+Filename: comp-runtime-language_0+58a405a0_esp32p4.ipk
+Size: 10212
+SHA256sum: 312341271ed21e09818ec4a05aec2360c687ca82af3837d23845daf366c10af8
+Description: Component runtime_language
+
+Package: comp-s3-client
+Version: 0+2a2099ec
+Depends: comp-hmac-sha256, comp-network-shares, comp-cert-store
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 36864
+ESPHome-PSRAM: 33852
+ESPHome-IRAM: 0
+Filename: comp-s3-client_0+2a2099ec_esp32p4.ipk
+Size: 19420
+SHA256sum: 84ece5a931c6455aefcdaf6222f4307fd156c1cba2e0118807459b477d6ccb69
+Description: Component s3_client
+
+Package: comp-scd4x
+Version: 0+f15541f5
+Depends: comp-sensirion-common
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8480
+ESPHome-IRAM: 0
+Filename: comp-scd4x_0+f15541f5_esp32p4.ipk
+Size: 4022
+SHA256sum: 6a77cec91d22f8f99c84ccffb49401eaa3e59891d99723996ad18fcc4a906e4f
+Description: Component scd4x
+
+Package: comp-screen-capture
+Version: 0+2f788699
+Depends: comp-avi, comp-microphone, comp-relay-link, comp-camera
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 40960
+ESPHome-PSRAM: 38032
+ESPHome-IRAM: 0
+Filename: comp-screen-capture_0+2f788699_esp32p4.ipk
+Size: 22608
+SHA256sum: 0d3e25b347baa370011ea1d5aa5895201cb9f46c96df24cca6678c3ca5bf5428
+Description: Component screen_capture
+
+Package: comp-script
+Version: 0+e9068f14
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4224
+ESPHome-IRAM: 0
+Filename: comp-script_0+e9068f14_esp32p4.ipk
+Size: 1046
+SHA256sum: 17c7d5fa0bbc15a8d48f0da549ff3c067ae6a4c6266ef7e73e9510612946952f
+Description: Component script
+
+Package: comp-sd-storage
+Version: 0+16feb4fb
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 36864
+ESPHome-PSRAM: 38696
+ESPHome-IRAM: 0
+Filename: comp-sd-storage_0+16feb4fb_esp32p4.ipk
+Size: 20004
+SHA256sum: e0feac111deaca498c50cf9c3a46d862904ff8d87ddf3062d8197ed5f1a143f2
+Description: Component sd_storage
+
+Package: comp-sensirion-common
+Version: 0+bee893a0
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4252
+ESPHome-IRAM: 0
+Filename: comp-sensirion-common_0+bee893a0_esp32p4.ipk
+Size: 2030
+SHA256sum: 463ebe86ad09ba5795b1c484486826d09cde3aeddc4671b2449fc2c9c96e8315
+Description: Component sensirion_common
+
+Package: comp-sgp30
+Version: 0+16d8847e
+Depends: comp-sensirion-common
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8520
+ESPHome-IRAM: 0
+Filename: comp-sgp30_0+16d8847e_esp32p4.ipk
+Size: 5148
+SHA256sum: ecdffc4b855aa20f98181f48a29a32c6f5e435dd9407f5844674bc6af06f9ae1
+Description: Component sgp30
+
+Package: comp-sgp4x
+Version: 0+47479e47
+Depends: comp-sensirion-common, lib-arduino-gas-index-a
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8512
+ESPHome-IRAM: 0
+Filename: comp-sgp4x_0+47479e47_esp32p4.ipk
+Size: 4904
+SHA256sum: 801167b5e0e040c07ee4231f7ca90112079a9ebb917a1ff94788e4f83d908f9e
+Description: Component sgp4x
+
+Package: comp-sht3xd
+Version: 0+ce03c6b9
+Depends: comp-sensirion-common
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4344
+ESPHome-IRAM: 0
+Filename: comp-sht3xd_0+ce03c6b9_esp32p4.ipk
+Size: 2902
+SHA256sum: 00448a953095d90eeccc2abdf722ca860ec1592a57fa93d227f3348561c22654
+Description: Component sht3xd
+
+Package: comp-sht4x
+Version: 0+40d52864
+Depends: comp-sensirion-common, lib-src
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4352
+ESPHome-IRAM: 0
+Filename: comp-sht4x_0+40d52864_esp32p4.ipk
+Size: 2990
+SHA256sum: 23d20f605da91850515e40b6248eaa96b9572eb80fd85dd971ae4d331d0e8ddb
+Description: Component sht4x
+
+Package: comp-sip-phone
+Version: 0+da17c9db
+Depends: lib-vfs, comp-resampler
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 61440
+ESPHome-PSRAM: 63172
+ESPHome-IRAM: 0
+Filename: comp-sip-phone_0+da17c9db_esp32p4.ipk
+Size: 37994
+SHA256sum: 6065033aff910fccebb6a5a3e37ec561e3cf89242b7fb51d69adb9309fb90234
+Description: Component sip_phone
+
+Package: comp-speaker
+Version: 0+52bd71d8
+Depends: lib-src
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 24576
+ESPHome-PSRAM: 21344
+ESPHome-IRAM: 0
+Filename: comp-speaker_0+52bd71d8_esp32p4.ipk
+Size: 12862
+SHA256sum: db7327851a0b043816be5b029a575656d9acb4b1bfdb35fc782e56a3058a5361
+Description: Platforms of speaker: media_player
+
+Package: comp-spi-ethernet
+Version: 0+ea0ae5ea
+Depends: lib-ch390, lib-dm9051, lib-enc28j60, lib-ksz8851snl, lib-w5500
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 12288
+ESPHome-PSRAM: 12848
+ESPHome-IRAM: 0
+Filename: comp-spi-ethernet_0+ea0ae5ea_esp32p4.ipk
+Size: 7098
+SHA256sum: 1130602d96a41ec2ae38e329e4298dadb1ccf905110f2b5a2998393005944d09
+Description: Component spi_ethernet
+
+Package: comp-stream-receiver
+Version: 0+2fcc92e5
+Depends: lib-vfs, comp-avi, comp-resampler
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 20480
+ESPHome-PSRAM: 21140
+ESPHome-IRAM: 0
+Filename: comp-stream-receiver_0+2fcc92e5_esp32p4.ipk
+Size: 10946
+SHA256sum: 80a7bb6f0e3774a2d661335783c9da4f7ecc1c8857a4438039bbcf6133740f24
+Description: Platforms of stream_receiver: media_player
+
+Package: comp-tas2780
+Version: 0+7e8e15a2
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8540
+ESPHome-IRAM: 0
+Filename: comp-tas2780_0+7e8e15a2_esp32p4.ipk
+Size: 4540
+SHA256sum: fcbef2cb2657c659504c0960327b00d3bb50656bb22637279098ef63e457e927
+Description: Component tas2780
+
+Package: comp-tas58xx
+Version: 0+d7980d01
+Depends: lib-src
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 12288
+ESPHome-PSRAM: 12780
+ESPHome-IRAM: 0
+Filename: comp-tas58xx_0+d7980d01_esp32p4.ipk
+Size: 5746
+SHA256sum: eca26a5021ff07d533ace677fa22fd260b11d0ceaf46763b4fce521825b50e1e
+Description: Component tas58xx
+
+Package: comp-template
+Version: 0+8fef6f1b
+Depends: lib-src
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8740
+ESPHome-IRAM: 0
+Filename: comp-template_0+8fef6f1b_esp32p4.ipk
+Size: 4062
+SHA256sum: d2269211cf15b2bd800b970a01a3f0346f7831eeaeb9fd1c1b5b849a353c4271
+Description: Platforms of template: binary_sensor, button, number, output, select, switch, text_sensor
+
+Package: comp-tmp102
+Version: 0+2d385e0d
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4320
+ESPHome-IRAM: 0
+Filename: comp-tmp102_0+2d385e0d_esp32p4.ipk
+Size: 2212
+SHA256sum: 29dbb85d1fa61e2acfad3bc68cb887be8cb934cbb4b15a85826560af20ecd33a
+Description: Component tmp102
+
+Package: comp-touchscreen
+Version: 0+beae838b
+Depends: comp-hid
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8480
+ESPHome-IRAM: 0
+Filename: comp-touchscreen_0+beae838b_esp32p4.ipk
+Size: 4374
+SHA256sum: 763e77341f2e9a3d456dae3b4ecd80305fad515b360952ff6d4770a97ad648f9
+Description: Component touchscreen
+
+Package: comp-tsl2561
+Version: 0+273719b7
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4364
+ESPHome-IRAM: 0
+Filename: comp-tsl2561_0+273719b7_esp32p4.ipk
+Size: 3086
+SHA256sum: 5d57a567c0d7c9e20693f0cc83d33b15f6c34d782f4dcba7c981e9d43291faf2
+Description: Component tsl2561
+
+Package: comp-udp
+Version: 0+c2dc1ea2
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8512
+ESPHome-IRAM: 0
+Filename: comp-udp_0+c2dc1ea2_esp32p4.ipk
+Size: 4294
+SHA256sum: b3505cf7b0e3d191f4c5696d4ae66171742bf8974f93ecf9437fa74e2c098a67
+Description: Component udp
+
+Package: comp-unicode
+Version: 0+93cc0713
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4212
+ESPHome-IRAM: 0
+Filename: comp-unicode_0+93cc0713_esp32p4.ipk
+Size: 1140
+SHA256sum: 5e25e373a3be132884ee17b6f24de6d3deeb4904b401e9aa97a4493ba836ec73
+Description: Component unicode
+
+Package: comp-usb-audio
+Version: 0+c78a0d03
+Depends: comp-microphone, comp-usb-host, comp-audio-devices
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 49152
+ESPHome-PSRAM: 50592
+ESPHome-IRAM: 0
+Filename: comp-usb-audio_0+c78a0d03_esp32p4.ipk
+Size: 30562
+SHA256sum: 2a554863e64b3fba1d45139b96cefd4a2cca4e050d29d5fed255d1a158f7ce74
+Description: Component usb_audio
+
+Package: comp-usb-bluetooth
+Version: 0+add6a4a4
+Depends: comp-usb-host, comp-bt-offload
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 20480
+ESPHome-PSRAM: 16940
+ESPHome-IRAM: 0
+Filename: comp-usb-bluetooth_0+add6a4a4_esp32p4.ipk
+Size: 10394
+SHA256sum: e7d6c8d3edf221e4a7b4be4371b52857ffc03a5c0c2afa8937c90e8b7d961546
+Description: Component usb_bluetooth
+
+Package: comp-usb-cdrom
+Version: 0+a556b9d2
+Depends: comp-usb-storage
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 16384
+ESPHome-PSRAM: 13024
+ESPHome-IRAM: 0
+Filename: comp-usb-cdrom_0+a556b9d2_esp32p4.ipk
+Size: 8242
+SHA256sum: 90f024b9e3adf260a11a2c1e53bfb528d19f938fb655d18718540f0d5fb240d2
+Description: Component usb_cdrom
+
+Package: comp-usb-ethernet
+Version: 0+22b5e693
+Depends: comp-usb-host
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 57344
+ESPHome-PSRAM: 55356
+ESPHome-IRAM: 0
+Filename: comp-usb-ethernet_0+22b5e693_esp32p4.ipk
+Size: 24886
+SHA256sum: 200366627c845317c5feacfc2a71c60313a1521793998db9645246c6d7f1a15b
+Description: Component usb_ethernet
+
+Package: comp-usb-hid
+Version: 0+cd44520e
+Depends: comp-hid, comp-usb-host, lib-src
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 32768
+ESPHome-PSRAM: 29768
+ESPHome-IRAM: 0
+Filename: comp-usb-hid_0+cd44520e_esp32p4.ipk
+Size: 18850
+SHA256sum: 937bf112dab642ddf60cd9f41edcb8b82acdeda6c9712e92cd20d575af5c465e
+Description: Component usb_hid
+
+Package: comp-usb-host
+Version: 0+4e15d5f3
+Depends: comp-bytebuffer, lib-usb
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 40960
+ESPHome-PSRAM: 37888
+ESPHome-IRAM: 0
+Filename: comp-usb-host_0+4e15d5f3_esp32p4.ipk
+Size: 22898
+SHA256sum: ba782cb1d0d186f137799cfdaf0ad567b91732ee999fda0ae9a7b0b81ee1586b
+Description: Component usb_host
+
+Package: comp-usb-storage
+Version: 0+0c285261
+Depends: comp-usb-host
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 28672
+ESPHome-PSRAM: 25712
+ESPHome-IRAM: 0
+Filename: comp-usb-storage_0+0c285261_esp32p4.ipk
+Size: 15014
+SHA256sum: 1ea50f641e0459c31feb1508c44a833477ba2f0bc8c6061d31af53fbe96a7908
+Description: Component usb_storage
+
+Package: comp-usb-uart-ch34x
+Version: 0+792c4a6a
+Depends: comp-usb-uart
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 4668
+ESPHome-IRAM: 0
+Filename: comp-usb-uart-ch34x_0+792c4a6a_esp32p4.ipk
+Size: 3300
+SHA256sum: 4083efac68bd2b21e402a688ecd699ee7150fccff4edec8ecff291ba46b9260d
+Description: Component usb_uart_ch34x
+
+Package: comp-usb-uart-ch934x
+Version: 0+9873b4b2
+Depends: comp-usb-uart
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 16384
+ESPHome-PSRAM: 16884
+ESPHome-IRAM: 0
+Filename: comp-usb-uart-ch934x_0+9873b4b2_esp32p4.ipk
+Size: 9152
+SHA256sum: 14c8de5298c8841e724690e9a78a294a5659bbfc2ba337dd95b644d3522769ab
+Description: Component usb_uart_ch934x
+
+Package: comp-usb-uart-cp210x
+Version: 0+7abf397c
+Depends: comp-usb-uart
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8476
+ESPHome-IRAM: 0
+Filename: comp-usb-uart-cp210x_0+7abf397c_esp32p4.ipk
+Size: 4344
+SHA256sum: cbd02b5b4e8725516868f0ec69f400b934da4db1be9e537c216b72cb8ef921f6
+Description: Component usb_uart_cp210x
+
+Package: comp-usb-uart-ft23xx
+Version: 0+cbb4fda9
+Depends: comp-usb-uart
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 12288
+ESPHome-PSRAM: 12616
+ESPHome-IRAM: 0
+Filename: comp-usb-uart-ft23xx_0+cbb4fda9_esp32p4.ipk
+Size: 5970
+SHA256sum: 7720202797fd109539d2917e3924e88aeec4a2849a1aa230105286a82814bf01
+Description: Component usb_uart_ft23xx
+
+Package: comp-usb-uart-pl2303
+Version: 0+005c0847
+Depends: comp-usb-uart
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8456
+ESPHome-IRAM: 0
+Filename: comp-usb-uart-pl2303_0+005c0847_esp32p4.ipk
+Size: 3780
+SHA256sum: e1e57d16e01dddc29cde4aa454697d2b9afc7ec5b4b0bda1dbff1a7c1c7f99a5
+Description: Component usb_uart_pl2303
+
+Package: comp-usb-uart
+Version: 0+fb870fbe
+Depends: comp-usb-host
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 24576
+ESPHome-PSRAM: 25532
+ESPHome-IRAM: 0
+Filename: comp-usb-uart_0+fb870fbe_esp32p4.ipk
+Size: 13590
+SHA256sum: 73ab25ddd47a44a79bb5b03667d8fc09efa3920817e4e9d795cfa6ec634b11ff
+Description: Component usb_uart
+
+Package: comp-usb-uvc
+Version: 0+f2d4d5d7
+Depends: comp-camera, comp-usb-host, comp-lvgl
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 20480
+ESPHome-PSRAM: 17016
+ESPHome-IRAM: 0
+Filename: comp-usb-uvc_0+f2d4d5d7_esp32p4.ipk
+Size: 11390
+SHA256sum: 2e69002f79dc404a61a6a769574414439f9876e4516fa8cb740d01d50085fb5b
+Description: Component usb_uvc
+
+Package: comp-usb-wifi
+Version: 0+4ebb2cb4
+Depends: comp-usb-host
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 110592
+ESPHome-PSRAM: 112840
+ESPHome-IRAM: 0
+Filename: comp-usb-wifi_0+4ebb2cb4_esp32p4.ipk
+Size: 52950
+SHA256sum: 970c44abc7a02fb1033aa073950a09139c9fc26bb134d90ab0adf120d35d09e3
+Description: Component usb_wifi
+
+Package: comp-veml7700
+Version: 0+5eba6dc2
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8488
+ESPHome-IRAM: 0
+Filename: comp-veml7700_0+5eba6dc2_esp32p4.ipk
+Size: 4206
+SHA256sum: 77306d6a58efe78525791fae6da4cc671adb31b40b8b748662f41e9b51d0536f
+Description: Component veml7700
+
+Package: comp-voice-assistant
+Version: 0+a74e191c
+Depends: comp-api, comp-micro-wake-word
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 28672
+ESPHome-PSRAM: 29616
+ESPHome-IRAM: 0
+Filename: comp-voice-assistant_0+a74e191c_esp32p4.ipk
+Size: 15972
+SHA256sum: a189876deebccee76176d984fbf0f0ea7348ddafb6535a2f79ca4957b8a39e98
+Description: Component voice_assistant
+
+Package: comp-voltage-sampler
+Version: 0+845b3cc7
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4212
+ESPHome-IRAM: 0
+Filename: comp-voltage-sampler_0+845b3cc7_esp32p4.ipk
+Size: 916
+SHA256sum: 7b835060c077ebd3bdd4a3a1d7e66bade2f5449b03dd4f725106ff617a3a7dea
+Description: Component voltage_sampler
+
+Package: comp-web-file-api
+Version: 0+8a58a75e
+Depends: comp-web-server
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 40960
+ESPHome-PSRAM: 42092
+ESPHome-IRAM: 0
+Filename: comp-web-file-api_0+8a58a75e_esp32p4.ipk
+Size: 21570
+SHA256sum: 38d704997bc7c4beff40be002e24b493ee6f50b6e7a644d651e6e3d9d4b34966
+Description: Component web_file_api
+
+Package: comp-web-file-browser
+Version: 0+8f548004
+Depends: comp-web-file-api
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8524
+ESPHome-IRAM: 0
+Filename: comp-web-file-browser_0+8f548004_esp32p4.ipk
+Size: 4268
+SHA256sum: 8b898eee1e174feefe29089135c8c19601e11f868688667cdf41cada82418189
+Description: Component web_file_browser
+
+Package: comp-web-server-base
+Version: 0+9b4c1b01
+Depends: comp-web-server-idf
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8544
+ESPHome-IRAM: 0
+Filename: comp-web-server-base_0+9b4c1b01_esp32p4.ipk
+Size: 4728
+SHA256sum: 597530265edcfc4ecddf369c74d65b3def11a8e08ab799eb8dc55e335df24105
+Description: Component web_server_base
+
+Package: comp-web-server-idf
+Version: 0+aeae0f50
+Depends: lib-multipart-parser
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 28672
+ESPHome-PSRAM: 29584
+ESPHome-IRAM: 0
+Filename: comp-web-server-idf_0+aeae0f50_esp32p4.ipk
+Size: 15378
+SHA256sum: 7b74d98d869d2241fbfd70c91401d8560eba40b0b7325bd2b96b370a9cefbb90
+Description: Component web_server_idf
+
+Package: comp-web-server
+Version: 0+33dfb9a5
+Depends: comp-web-server-base, lib-src, comp-cert-store, comp-runtime-language
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 77824
+ESPHome-PSRAM: 80616
+ESPHome-IRAM: 0
+Filename: comp-web-server_0+33dfb9a5_esp32p4.ipk
+Size: 41392
+SHA256sum: 12f2c999a8e94c7d443fc48c29f0005f86e7feb859e17a96b92d1a8cb7c4bddd
+Description: Component web_server
+
+Package: comp-web-settings
+Version: 0+8604f21b
+Depends: comp-web-server
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4296
+ESPHome-IRAM: 0
+Filename: comp-web-settings_0+8604f21b_esp32p4.ipk
+Size: 1498
+SHA256sum: 5abddb77e5e0a5a5b1ae10b88d37bc4fa6c5b35b2ea0d1f39109f14e8908e089
+Description: Component web_settings
+
+Package: comp-webdav-server
+Version: 0+9034c1a2
+Depends: comp-network-services, comp-web-file-api
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 16384
+ESPHome-PSRAM: 16944
+ESPHome-IRAM: 0
+Filename: comp-webdav-server_0+9034c1a2_esp32p4.ipk
+Size: 9592
+SHA256sum: 5aa6e9cd3b4bb34d21facea80af7d982062254247f4f35f8caa9f1702f05d4f2
+Description: Component webdav_server
+
+Package: comp-wifi-info
+Version: 0+eb7bd309
+Depends: comp-wifi
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4396
+ESPHome-IRAM: 0
+Filename: comp-wifi-info_0+eb7bd309_esp32p4.ipk
+Size: 2306
+SHA256sum: 0582aa86b4309155765c80895554dc05264a5fc84492628c4c3a3d6dec6a4988
+Description: Component wifi_info
+
+Package: comp-wifi-signal
+Version: 0+9531f395
+Depends: comp-wifi
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4340
+ESPHome-IRAM: 0
+Filename: comp-wifi-signal_0+9531f395_esp32p4.ipk
+Size: 2154
+SHA256sum: 80dfb0372c17add1ce950a4f543cd7f4122800ee35684b9ca1c38bc4e9b68640
+Description: Component wifi_signal
+
+Package: comp-wifi
+Version: 0+8de00a9d
+Depends: comp-esp32-hosted, comp-web-server
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 49152
+ESPHome-PSRAM: 46444
+ESPHome-IRAM: 0
+Filename: comp-wifi_0+8de00a9d_esp32p4.ipk
+Size: 27296
+SHA256sum: ca34fc79cd2373f7e55c9f8d4640d69ab94df68aca8b10b48586b27f7d5186b8
+Description: Component wifi
+
+Package: csi-camera
+Version: 0+f3f9a83c
+Depends: comp-mipi-csi, comp-script
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 12288
+ESPHome-PSRAM: 13788
+ESPHome-IRAM: 0
+ESPHome-Features: lvgl=1=Preview on the screen=lvgl
+Filename: csi-camera_0+f3f9a83c_esp32p4.ipk
+Size: 7238
+SHA256sum: 59cd2c3204bba8d028d4506e445cb37858e6c73da3878d842cb7a4866933360d
+Description: CSI camera
+
+Package: dashboard
+Version: 0+509edb5d
+Depends: stream-receiver, ui, relay
+Architecture: esp32p4
+Section: Apps
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 45056
+ESPHome-PSRAM: 46884
+ESPHome-IRAM: 0
+Filename: dashboard_0+509edb5d_esp32p4.ipk
+Size: 23190
+SHA256sum: 3289db6cc89b7b5b3eef5df3ad138b7521ecf5950c2f2135e02ae6d7a8495be4
+Description: Dashboard
+
+Package: debug
+Version: 0+acbf4c26
+Depends: comp-debug
+Architecture: esp32p4
+Section: Developer
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 12288
+ESPHome-PSRAM: 13256
+ESPHome-IRAM: 0
+Filename: debug_0+acbf4c26_esp32p4.ipk
+Size: 5636
+SHA256sum: 00dc2c0879bf6292eb59812ea702abf01fa6423ec3e8ff8f3a918cdc4d9de610
+Description: Debug sensors
+
+Package: devctl
+Version: 0+da787f74
+Depends: comp-boot-announce, lib-lvgl
+Architecture: esp32p4
+Section: Developer
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 32768
+ESPHome-PSRAM: 31068
+ESPHome-IRAM: 0
+ESPHome-Features: lvgl=1=Screen control (LVGL)=lvgl;screencast=1=Screenshots and screencast=capture;audio_state=1=Audio state=audio;ha_api_way=0=Home Assistant API=ha_api;web_way=0=Web server=web_server;mqtt_way=0=MQTT=mqtt
+Filename: devctl_0+da787f74_esp32p4.ipk
+Size: 18078
+SHA256sum: c5a6f6a4081287bfc17aea24a52edacc4e5474da4129fbb14c588e0dc48456aa
+Description: Devctl support
+
+Package: display-backlight
+Version: 0+83f64a69
+Depends: comp-display, display-dsi, lib-src
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 12288
+ESPHome-PSRAM: 8996
+ESPHome-IRAM: 0
+Filename: display-backlight_0+83f64a69_esp32p4.ipk
+Size: 6400
+SHA256sum: b3c64e30ed01c72385e204d4afa356b2adcf3ec6e492b67496822644f49f154a
+Description: Display backlight light
+
+Package: display-dsi
+Version: 0+c950494c
+Depends: comp-mipi-dsi
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 73728
+ESPHome-PSRAM: 74700
+ESPHome-IRAM: 0
+Filename: display-dsi_0+c950494c_esp32p4.ipk
+Size: 21222
+SHA256sum: b45e1cab523c6b527f43ae7d6331597b68c16cae80542f64608fd6fe41d5e38e
+Description: MIPI DSI display
+
+Package: dsi-dfr0550
+Version: 0+2e386c1a
+Depends: comp-ft5x06, display-dsi
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9004
+ESPHome-IRAM: 0
+Filename: dsi-dfr0550_0+2e386c1a_esp32p4.ipk
+Size: 4650
+SHA256sum: 2e0d5328ca46e7188c28e0221a8f131383051abe87f3a7855ef99954f667efe3
+Description: Display DFR0550
+
+Package: dsi-eca20-mha1-i
+Version: 0+ad72ed72
+Depends: display-dsi
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4336
+ESPHome-IRAM: 0
+Filename: dsi-eca20-mha1-i_0+ad72ed72_esp32p4.ipk
+Size: 2492
+SHA256sum: ee8d6bd4b7b5795a6da96f584ac724dc69f90b3a7bb17a4a3f54799f64b03585
+Description: Display ECA20-MHA1-I
+
+Package: dsi-elecrow-p4-7
+Version: 0+e9c08b78
+Depends: comp-ledc, comp-gt911, display-dsi
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9212
+ESPHome-IRAM: 0
+Filename: dsi-elecrow-p4-7_0+e9c08b78_esp32p4.ipk
+Size: 5702
+SHA256sum: 7f58e469f2d126561e0bbcea6701f082af33356e8effe4bdf858dbe6990a9ab2
+Description: Display ELECROW-P4-7
+
+Package: dsi-jc1060p470-v2
+Version: 0+99a0b08c
+Depends: comp-gt911, display-dsi
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9028
+ESPHome-IRAM: 0
+Filename: dsi-jc1060p470-v2_0+99a0b08c_esp32p4.ipk
+Size: 4966
+SHA256sum: b83e496a5148723ce391f71c17bf8d33164cade7f767148fcf6166ddb3d68ea2
+Description: Display JC1060P470-V2
+
+Package: dsi-jc1060p470
+Version: 0+ba58bb3f
+Depends: comp-gt911, display-dsi
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9016
+ESPHome-IRAM: 0
+Filename: dsi-jc1060p470_0+ba58bb3f_esp32p4.ipk
+Size: 4826
+SHA256sum: 534a9bd6e12146d66e76a01fa39bfe0c780def801212808f4fbff9e365d440bb
+Description: Display JC1060P470
+
+Package: dsi-jc4880p443
+Version: 0+339ce269
+Depends: comp-gt911, display-dsi
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9056
+ESPHome-IRAM: 0
+Filename: dsi-jc4880p443_0+339ce269_esp32p4.ipk
+Size: 5162
+SHA256sum: aaf0282e8994772b0d177cd855bdae2c1d86cb0fb5959289e7b296cbc087243c
+Description: Display JC4880P443
+
+Package: dsi-jc8012p4a1-v2
+Version: 0+80321a91
+Depends: comp-gsl3680, display-dsi
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9096
+ESPHome-IRAM: 0
+Filename: dsi-jc8012p4a1-v2_0+80321a91_esp32p4.ipk
+Size: 5586
+SHA256sum: f113190ae18961bc48602cf1bb15b0177bae584a7b00e87732c918f4a19dea87
+Description: Display JC8012P4A1-V2
+
+Package: dsi-jc8012p4a1
+Version: 0+0586a02a
+Depends: comp-gsl3680, display-dsi
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9096
+ESPHome-IRAM: 0
+Filename: dsi-jc8012p4a1_0+0586a02a_esp32p4.ipk
+Size: 5556
+SHA256sum: ca0478ebd0460fbe46f64ecd68a73488f8170892ba2fa48efbbf8b6501efc412
+Description: Display JC8012P4A1
+
+Package: dsi-rpi-7inch-v1
+Version: 0+69b6c0f5
+Depends: comp-i2c-device, comp-ft5x06, comp-template, display-dsi
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9208
+ESPHome-IRAM: 0
+Filename: dsi-rpi-7inch-v1_0+69b6c0f5_esp32p4.ipk
+Size: 5560
+SHA256sum: 70119bf0cb245d69ce07267aaee287e4d546bce82b20b4f99579c91a89bfac3b
+Description: Display RPI-7INCH-V1
+
+Package: dsi-ws-10-1-t-a
+Version: 0+9f030678
+Depends: comp-gt911, display-dsi
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9016
+ESPHome-IRAM: 0
+Filename: dsi-ws-10-1-t-a_0+9f030678_esp32p4.ipk
+Size: 5182
+SHA256sum: 5f24892b7af3ebd4ee7ce721b290d6d764430f6e6ef0f81d832ac6307db080d6
+Description: Display WAVESHARE-10.1-DSI-TOUCH-A
+
+Package: dsi-ws-3-4-t-c
+Version: 0+212315f8
+Depends: comp-gt911, display-dsi
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9016
+ESPHome-IRAM: 0
+Filename: dsi-ws-3-4-t-c_0+212315f8_esp32p4.ipk
+Size: 5168
+SHA256sum: 4d8a4148408e2785bafd58069388a42c4e68bb5c0b484134e41432b627aee467
+Description: Display WAVESHARE-3.4-DSI-TOUCH-C
+
+Package: dsi-ws-4-3-dsi
+Version: 0+2b03be84
+Depends: comp-ft5x06, display-dsi
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9004
+ESPHome-IRAM: 0
+Filename: dsi-ws-4-3-dsi_0+2b03be84_esp32p4.ipk
+Size: 4678
+SHA256sum: f12c127e21b155581f7e0067d7288ad9f17f774e297c835806c94f6b27e9d746
+Description: Display WAVESHARE-4.3-DSI
+
+Package: dsi-ws-4-t-c
+Version: 0+bccd424f
+Depends: comp-gt911, display-dsi
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9016
+ESPHome-IRAM: 0
+Filename: dsi-ws-4-t-c_0+bccd424f_esp32p4.ipk
+Size: 5160
+SHA256sum: ecc70ba176d1d21ffedccef09387279a82343246a4e57f665284a9aadaf5c52a
+Description: Display WAVESHARE-4-DSI-TOUCH-C
+
+Package: dsi-ws-7-t-a
+Version: 0+ea5bbdf3
+Depends: comp-gt911, display-dsi
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9016
+ESPHome-IRAM: 0
+Filename: dsi-ws-7-t-a_0+ea5bbdf3_esp32p4.ipk
+Size: 5156
+SHA256sum: eb34ee47aee526f9af071216595f103382e78d0a5f3793171e7bd70df53c8ee2
+Description: Display WAVESHARE-7-DSI-TOUCH-A
+
+Package: dsi-ws-8-t-a
+Version: 0+2197496c
+Depends: comp-gt911, display-dsi
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9016
+ESPHome-IRAM: 0
+Filename: dsi-ws-8-t-a_0+2197496c_esp32p4.ipk
+Size: 5108
+SHA256sum: d5acf4c61593b5b20a5e4067520043b02a02e2b968e1ce60dca0a636df6f727b
+Description: Display WAVESHARE-8-DSI-TOUCH-A
+
+Package: dsi-ws-p4-86-panel
+Version: 0+4a6909c8
+Depends: comp-gt911, display-dsi
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9028
+ESPHome-IRAM: 0
+Filename: dsi-ws-p4-86-panel_0+4a6909c8_esp32p4.ipk
+Size: 5006
+SHA256sum: 5558faf6b964a1b55b237c7bb0ff19d9d97667d86796118f4c24431db3047a87
+Description: Display WAVESHARE-P4-86-PANEL
+
+Package: dsi-ws-p4-nano-10-1
+Version: 0+a47fa9d9
+Depends: comp-gt911, display-dsi
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9016
+ESPHome-IRAM: 0
+Filename: dsi-ws-p4-nano-10-1_0+a47fa9d9_esp32p4.ipk
+Size: 5184
+SHA256sum: 09382422b61e07ed8e5c4211b7ac6aaf0e8f22196e898b288a33d4b1d7c91dd1
+Description: Display WAVESHARE-P4-NANO-10.1
+
+Package: dsi-ws-p4lcd-3-4c
+Version: 0+792f8438
+Depends: comp-gt911, display-dsi
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9016
+ESPHome-IRAM: 0
+Filename: dsi-ws-p4lcd-3-4c_0+792f8438_esp32p4.ipk
+Size: 5184
+SHA256sum: d7de8c3ebb94ea41a08ac5ceb8e39ca1e2418889e67f5af412a8e9f5f2a0eefd
+Description: Display WAVESHARE-ESP32-P4-WIFI6-TOUCH-LCD-3.4C
+
+Package: dsi-ws-p4lcd-4c
+Version: 0+53e70757
+Depends: comp-gt911, display-dsi
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9016
+ESPHome-IRAM: 0
+Filename: dsi-ws-p4lcd-4c_0+53e70757_esp32p4.ipk
+Size: 5186
+SHA256sum: 62d84e03deb1e5659f1bcb0dbc2e0508210fa40bbffe433b117b1ce6bda6d8ea
+Description: Display WAVESHARE-ESP32-P4-WIFI6-TOUCH-LCD-4C
+
+Package: dsi-ws-p4lcd-7b
+Version: 0+00303449
+Depends: comp-gt911, display-dsi
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9028
+ESPHome-IRAM: 0
+Filename: dsi-ws-p4lcd-7b_0+00303449_esp32p4.ipk
+Size: 4806
+SHA256sum: 24e09c6ca0aee71d9ba5fb53b92492597ac3f416a4824bc67760d147d9a0ef8f
+Description: Display WAVESHARE-ESP32-P4-WIFI6-TOUCH-LCD-7B
+
+Package: editor
+Version: 0+7e993c9f
+Depends: ui
+Architecture: esp32p4
+Section: Apps
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 73728
+ESPHome-PSRAM: 78888
+ESPHome-IRAM: 0
+Filename: editor_0+7e993c9f_esp32p4.ipk
+Size: 36312
+SHA256sum: ac134592b023517b2cc5d9765d21b3e2dce2afde040d1b4dc2536d7d7d8477b7
+Description: Editor
+
+Package: emu-gb
+Version: 0+e23e9206
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-PSRAM: 53760
+Filename: emu-gb_0+e23e9206_esp32p4.ipk
+Size: 38478
+SHA256sum: bcaa044c71a04df6f2b4d3953f37c4076c415b58f7edc188bcb15242579c9f7d
+Description: Game Boy
+
+Package: emu-gw
+Version: 0+7d695e58
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-PSRAM: 26160
+Filename: emu-gw_0+7d695e58_esp32p4.ipk
+Size: 22208
+SHA256sum: 00de98f3e1bd0f880188e2285f24ac28b2ab48d28652450217023db6155124dd
+Description: Game & Watch
+
+Package: emu-lynx
+Version: 0+c18b6f0f
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-PSRAM: 98520
+Filename: emu-lynx_0+c18b6f0f_esp32p4.ipk
+Size: 56826
+SHA256sum: 6e05fab071aeb3f46e93103372fcad926f74a7beb8d3dfbe76a8d5ec57ed932b
+Description: Lynx
+
+Package: emu-md
+Version: 0+aeb4185a
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-PSRAM: 786680
+Filename: emu-md_0+aeb4185a_esp32p4.ipk
+Size: 132476
+SHA256sum: aed7c3263ba7fb538058ab09bd64e90e5452d953e9d09f83aefb7ed46652da93
+Description: Mega Drive
+
+Package: emu-msx
+Version: 0+dd1b5e71
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-PSRAM: 266368
+Filename: emu-msx_0+dd1b5e71_esp32p4.ipk
+Size: 120734
+SHA256sum: b07ea01d9a2b735c8e49742d8f4cacec1c749f678676583c3273cef6aad8563d
+Description: MSX
+
+Package: emu-nes
+Version: 0+011e7ca6
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-PSRAM: 131816
+Filename: emu-nes_0+011e7ca6_esp32p4.ipk
+Size: 77748
+SHA256sum: 9d00cb3b148e881313cf395d1b696c8ad167becbcf51c3f494f47d9b9ee6fd5f
+Description: NES
+
+Package: emu-pce
+Version: 0+8f20115e
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-PSRAM: 61752
+Filename: emu-pce_0+8f20115e_esp32p4.ipk
+Size: 30108
+SHA256sum: 3cb27fcbae3cb2e6519104d32ac4a52eca65ba53755fd126579208f0ae6a9229
+Description: PC Engine
+
+Package: emu-sms
+Version: 0+2c1c1a3a
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-PSRAM: 98532
+Filename: emu-sms_0+2c1c1a3a_esp32p4.ipk
+Size: 53086
+SHA256sum: c567d0bd0ffa8ee6c39530633b8da6e01451e1828e7bc193d7edcdc59190783a
+Description: Master System
+
+Package: emu-snes
+Version: 0+3244b84e
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-PSRAM: 243676
+Filename: emu-snes_0+3244b84e_esp32p4.ipk
+Size: 133496
+SHA256sum: f979a626bdc936eef0c0f0a304b469a143acf08db673aff2ce0db36785a4d31b
+Description: Super Nintendo
+
+Package: emulator-ui
+Version: 0+8230aa30
+Depends: emulator
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 49152
+ESPHome-PSRAM: 51664
+ESPHome-IRAM: 0
+Filename: emulator-ui_0+8230aa30_esp32p4.ipk
+Size: 19992
+SHA256sum: 61a9ad1be24192d2ba9ac58cb6783619e97b8c60b1c5e2c94496624a156544a9
+Description: Games settings page
+
+Package: emulator
+Version: 0+a1ddade3
+Depends: comp-emulator, comp-resampler, ui
+Architecture: esp32p4
+Section: Apps
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 110592
+ESPHome-PSRAM: 126336
+ESPHome-IRAM: 0
+ESPHome-Features: touch=1=Touch controls=display_dsi;sound=1=Sound=audio;bluetooth=1=Bluetooth controllers=bluetooth;nes=1=NES=emu_nes;gb=1=Game Boy=emu_gb;sms=1=Master System=emu_sms;pce=1=PC Engine=emu_pce;lynx=1=Lynx=emu_lynx;snes=1=Super Nintendo=emu_snes;md=1=Mega Drive=emu_md;gw=1=Game & Watch=emu_gw;msx=1=MSX=emu_msx;ui=1=Settings page=emulator_ui
+Filename: emulator_0+a1ddade3_esp32p4.ipk
+Size: 52088
+SHA256sum: 1541e081ab440d634d126913ab3aff7ad27616d228601491d334571fe02f5895
+Description: Games
+
+Package: ens160
+Version: 0+e0d110de
+Depends: comp-ens160-i2c
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8932
+ESPHome-IRAM: 0
+Filename: ens160_0+e0d110de_esp32p4.ipk
+Size: 5042
+SHA256sum: b3d6a605cc0cd92138e12e2c15844ed06d3e33ce2bd7b82b774ecf82b7af1746
+Description: ENS160
+
+Package: esp32-hosted-ui
+Version: 0+92614193
+Depends: esp32-hosted, ui
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 20480
+ESPHome-PSRAM: 22888
+ESPHome-IRAM: 0
+Filename: esp32-hosted-ui_0+92614193_esp32p4.ipk
+Size: 10658
+SHA256sum: 1b2248e77b4788d7327ce40fa05af124b5489d9f3254b74f10f3b9dfd9be3bab
+Description: Coprocessor settings page
+
+Package: esp32-hosted
+Version: 0+1437f944
+Depends: comp-esp32-hosted, comp-template
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 24576
+ESPHome-PSRAM: 25156
+ESPHome-IRAM: 0
+ESPHome-Features: ui=1=Settings page=esp32_hosted_ui
+Filename: esp32-hosted_0+1437f944_esp32p4.ipk
+Size: 12652
+SHA256sum: ae7feac6ecf6c207f80046380585093a711ea780d5391ac28517c3c2eb03c4d2
+Description: ESP32 hosted coprocessor
+
+Package: ethernet
+Version: 0+55b48e0b
+Depends: comp-ethernet
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8668
+ESPHome-IRAM: 0
+ESPHome-Features: lan8720=0=LAN8720=lib_lan87xx;rtl8201=0=RTL8201=lib_rtl8201;dp83848=0=DP83848=lib_dp83848;ip101=0=IP101=lib_ip101;jl1101=0=JL1101=;ksz8081=0=KSZ8081=lib_ksz80xx;ksz8081rna=0=KSZ8081RNA=lib_ksz80xx;lan8670=0=LAN8670=lib_lan867x
+Filename: ethernet_0+55b48e0b_esp32p4.ipk
+Size: 4072
+SHA256sum: 444c299c64efc71fa4a10c5fbfba5dbcfe3e631ada11b2ccf6db20b8e8f55843
+Description: Ethernet
+
+Package: file-manager
+Version: 0+07a4f3ef
+Depends: ui
+Architecture: esp32p4
+Section: Apps
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 86016
+ESPHome-PSRAM: 86272
+ESPHome-IRAM: 0
+Filename: file-manager_0+07a4f3ef_esp32p4.ipk
+Size: 42860
+SHA256sum: c2187837b17a530e7a8cfb3bceef568dece2f71a4a1791c69ce113a9f7fb79cb
+Description: FileManager
+
+Package: flash-programmer
+Version: 0+9cf9aa36
+Depends: ui
+Architecture: esp32p4
+Section: Developer
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 40960
+ESPHome-PSRAM: 40136
+ESPHome-IRAM: 0
+Filename: flash-programmer_0+9cf9aa36_esp32p4.ipk
+Size: 21546
+SHA256sum: f1d742475d2f1bebca6948dcda4f4bc45fd1bd8ea10fcaf64533cd62b5f529c1
+Description: FlashProgrammer
+
+Package: ftp-client
+Version: 0+572532c4
+Depends: comp-ftp-client, network-shares
+Architecture: esp32p4
+Section: Services
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4340
+ESPHome-IRAM: 0
+ESPHome-Features: tls=0=TLS certificates from the certificate store=cert_store
+Filename: ftp-client_0+572532c4_esp32p4.ipk
+Size: 2840
+SHA256sum: 79d1a26fa72175a589b46816909eb99b8ebeafdd240757b1f65bd75e0c61c0f2
+Description: FTP client
+
+Package: ftp-server
+Version: 0+266bfcc3
+Depends: comp-ftp-server, network-services
+Architecture: esp32p4
+Section: Services
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 7552
+ESPHome-IRAM: 0
+ESPHome-Features: tls=0=FTPS (certificate from the certificate store)=cert_store
+Filename: ftp-server_0+266bfcc3_esp32p4.ipk
+Size: 3354
+SHA256sum: c3fca2a7109dbc6ebec67594d432ef079f08912c9be100c4cd86b0f294db3992
+Description: FTP server
+
+Package: gamepad-dualsense
+Version: 0+dbef8f2e
+Depends: ui, usb-hid|bluetooth
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 180224
+ESPHome-PSRAM: 178092
+ESPHome-IRAM: 0
+Filename: gamepad-dualsense_0+dbef8f2e_esp32p4.ipk
+Size: 28676
+SHA256sum: ae8caad557dfa36021e43351c7674b9b0d9917581d0e9513a0b45d1f3a3f3092
+Description: DualSense gamepad UI
+
+Package: gamepad-dualshock3
+Version: 0+b242f62a
+Depends: ui, usb-hid|bluetooth
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 360448
+ESPHome-PSRAM: 362152
+ESPHome-IRAM: 0
+Filename: gamepad-dualshock3_0+b242f62a_esp32p4.ipk
+Size: 29554
+SHA256sum: 75419f6916f13fcec1a441f03eed930422e9e7f5f977d4192d1ebd49439a4524
+Description: DualShock 3 gamepad UI
+
+Package: gamepad-dualshock4
+Version: 0+38e9d6b3
+Depends: ui, usb-hid|bluetooth
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 180224
+ESPHome-PSRAM: 181976
+ESPHome-IRAM: 0
+Filename: gamepad-dualshock4_0+38e9d6b3_esp32p4.ipk
+Size: 29852
+SHA256sum: c828417ce7e02304945048ea387e54cfef70d5fb39a54807aa9440ec7616322f
+Description: DualShock 4 gamepad UI
+
+Package: gamepad-generic
+Version: 0+139d0769
+Depends: ui, usb-hid|bluetooth
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 167936
+ESPHome-PSRAM: 165452
+ESPHome-IRAM: 0
+Filename: gamepad-generic_0+139d0769_esp32p4.ipk
+Size: 24730
+SHA256sum: a284355a20e1eba7ab86a9cdd8c75988a80dc94ff04c090816336ab3876dacf3
+Description: Generic gamepad UI
+
+Package: gamepad-switch-pro
+Version: 0+0616f407
+Depends: ui, usb-hid|bluetooth
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 172032
+ESPHome-PSRAM: 173680
+ESPHome-IRAM: 0
+Filename: gamepad-switch-pro_0+0616f407_esp32p4.ipk
+Size: 28588
+SHA256sum: e16403fe67e3c4ac7a296e40a313415278bc5d30cff99112e32eb3ed33866088
+Description: Switch Pro gamepad UI
+
+Package: gamepad-xbox-one
+Version: 0+16aa4271
+Depends: ui, usb-hid|bluetooth
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 172032
+ESPHome-PSRAM: 173664
+ESPHome-IRAM: 0
+Filename: gamepad-xbox-one_0+16aa4271_esp32p4.ipk
+Size: 27768
+SHA256sum: f0e74e5e917a6b31527a06aa144aa5e4b26788b6e5cb2eadafe981b6d1ced07e
+Description: Xbox One gamepad UI
+
+Package: gamepad-xbox
+Version: 0+322e6255
+Depends: ui, usb-hid|bluetooth
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 172032
+ESPHome-PSRAM: 173684
+ESPHome-IRAM: 0
+Filename: gamepad-xbox_0+322e6255_esp32p4.ipk
+Size: 28334
+SHA256sum: 0d9a770ff10f2ec224922a613306fadc3800ba0479653ad32b2646ccb5e702ce
+Description: Xbox gamepad UI
+
+Package: gpio-input
+Version: 0+15a5488d
+Depends: comp-gpio
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8624
+ESPHome-IRAM: 0
+Filename: gpio-input_0+15a5488d_esp32p4.ipk
+Size: 4128
+SHA256sum: 848b632f051a7009756f52941d7616ff9def3d4d39178c9350d06fe7899d106d
+Description: GPIO input
+
+Package: gpio-switch
+Version: 0+d2965cf8
+Depends: comp-gpio
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8596
+ESPHome-IRAM: 0
+Filename: gpio-switch_0+d2965cf8_esp32p4.ipk
+Size: 3908
+SHA256sum: 18abfa07e7707b25646536a287a9a1bf53b127414f098dd1a4cfd306e61ba92c
+Description: GPIO switch
+
+Package: ha-api
+Version: 0+626fe575
+Depends: comp-homeassistant, api-core, network-services
+Architecture: esp32p4
+Section: Services
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9032
+ESPHome-IRAM: 0
+Filename: ha-api_0+626fe575_esp32p4.ipk
+Size: 4590
+SHA256sum: fc9498c94d2f2107062901cc5be808f103aba3bd0ea96a2536b7893df9c8cbc0
+Description: Home Assistant API
+
+Package: hdc1080
+Version: 0+f00e0342
+Depends: comp-hdc1080
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8760
+ESPHome-IRAM: 0
+Filename: hdc1080_0+f00e0342_esp32p4.ipk
+Size: 4660
+SHA256sum: 1d735a266cc9a8296f09dd7507363faaac115e48a52f3fd47d9c1fbc972df253
+Description: HDC1080
+
+Package: htu21d
+Version: 0+9690ae19
+Depends: comp-htu21d
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8768
+ESPHome-IRAM: 0
+Filename: htu21d_0+9690ae19_esp32p4.ipk
+Size: 4704
+SHA256sum: 395f155bdf796001bec724d40ad1b90f03e1a97d112160e0692bb2409663aeec
+Description: HTU21D
+
+Package: ina219
+Version: 0+ae7c5c68
+Depends: comp-ina219
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8896
+ESPHome-IRAM: 0
+Filename: ina219_0+ae7c5c68_esp32p4.ipk
+Size: 4976
+SHA256sum: 24c19bcae05fd1df9e479fab8912969d8be9e5be30a6d1e7aa2b1580f8c4d78d
+Description: INA219
+
+Package: ina226
+Version: 0+18559c5a
+Depends: comp-ina226
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8900
+ESPHome-IRAM: 0
+Filename: ina226_0+18559c5a_esp32p4.ipk
+Size: 4994
+SHA256sum: fc082d88920782facc238f5e1c9cd92d17a3d15a8ab88e346642c005fc47a740
+Description: INA226
+
+Package: internal-temperature
+Version: 0+c10b8952
+Depends: comp-internal-temperature
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8604
+ESPHome-IRAM: 0
+Filename: internal-temperature_0+c10b8952_esp32p4.ipk
+Size: 4076
+SHA256sum: 012faff3599633c07c3fa085fca0a1fadc72a74a0160dcde6e0e3d17940f4eb5
+Description: Chip temperature
+
+Package: ir-remotes
+Version: 0+3bf632b2
+Depends: comp-ir-remotes, comp-script, irtoy, lib-lvgl
+Architecture: esp32p4
+Section: Apps
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 225280
+ESPHome-PSRAM: 241640
+ESPHome-IRAM: 0
+ESPHome-Features: ui=1=Settings page=ui
+Filename: ir-remotes_0+3bf632b2_esp32p4.ipk
+Size: 78436
+SHA256sum: e4def2a0e1e862b1cc53b380e1545b6a5d4c0a14dd9967da605dc85f4a409d25
+Description: IR remotes
+
+Package: irtoy
+Version: 0+8c0fb5da
+Depends: comp-irtoy, usb-uart
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4464
+ESPHome-IRAM: 0
+Filename: irtoy_0+8c0fb5da_esp32p4.ipk
+Size: 2398
+SHA256sum: a2ad61ac2d01a6e44287c331b5b57115cead124dfca8ca99819884a608a23241
+Description: IR Toy
+
+Package: kbd-layout-commands
+Version: 0+b9620879
+Depends: keyboard-layouts
+Architecture: esp32p4
+Section: Developer
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 4504
+ESPHome-IRAM: 0
+Filename: kbd-layout-commands_0+b9620879_esp32p4.ipk
+Size: 3576
+SHA256sum: e5355e6c2bb06db5d70c743a14e6f1cb14ee32304bc46ccbb033f204a25bd70d
+Description: Keyboard layout commands
+
+Package: key-binding-commands
+Version: 0+f539ba7b
+Depends: comp-template, lvgl
+Architecture: esp32p4
+Section: Developer
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 12288
+ESPHome-PSRAM: 13768
+ESPHome-IRAM: 0
+Filename: key-binding-commands_0+f539ba7b_esp32p4.ipk
+Size: 7778
+SHA256sum: fe917a921b448a94c87861bc70536c28ac73c1cc2f5fab217b5597cca0e4694a
+Description: Key binding commands
+
+Package: keyboard-layouts
+Version: 0+e91ba9d5
+Depends: comp-keyboard-layouts, comp-script, comp-template, lib-lvgl
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 131072
+ESPHome-PSRAM: 138612
+ESPHome-IRAM: 0
+ESPHome-Features: ui=1=Settings page=ui
+Filename: keyboard-layouts_0+e91ba9d5_esp32p4.ipk
+Size: 52320
+SHA256sum: 643dfa47a4728b7334eae906520e64462a6a66fb81840e9966e33629987c4614
+Description: Keyboard layouts
+
+Package: lib-arduino-gas-index-a
+Version: 0+74c39673
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4268
+ESPHome-IRAM: 0
+Filename: lib-arduino-gas-index-a_0+74c39673_esp32p4.ipk
+Size: 2890
+SHA256sum: c485e5a4d22d95954daf5e48afd073a912a12e26d34711d6162dabe700f81436
+Description: Library arduino-gas-index-algorithm
+
+Package: lib-ch390
+Version: 0+fd7ab66a
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 16384
+ESPHome-PSRAM: 16732
+ESPHome-IRAM: 0
+Filename: lib-ch390_0+fd7ab66a_esp32p4.ipk
+Size: 8638
+SHA256sum: 5ea9f5d07e91b3554ead97c0abc284253ab5ec61c88cc58c30a765a1f6dbebd7
+Description: ESPHome package lib_ch390
+
+Package: lib-dl-lib-esp-audio-pr
+Version: 0+0ae1ad13
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 57344
+ESPHome-PSRAM: 56348
+ESPHome-IRAM: 0
+Filename: lib-dl-lib-esp-audio-pr_0+0ae1ad13_esp32p4.ipk
+Size: 36066
+SHA256sum: f47fc37f8fa5d19bc1ce15ea8ecb0b5c53c762fcf959a0b36341d8044eff3e3f
+Description: Library dl_lib, esp_audio_processor, espressif__dl_fft
+
+Package: lib-dm9051
+Version: 0+38732831
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 20480
+ESPHome-PSRAM: 20824
+ESPHome-IRAM: 0
+Filename: lib-dm9051_0+38732831_esp32p4.ipk
+Size: 9646
+SHA256sum: fc296e80112ed0e378f32f934a5645fbb1ba9b351136de949aede79afe87fd0c
+Description: ESPHome package lib_dm9051
+
+Package: lib-dp83848
+Version: 0+c3b136ac
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4300
+ESPHome-IRAM: 0
+Filename: lib-dp83848_0+c3b136ac_esp32p4.ipk
+Size: 2374
+SHA256sum: f43a6e5c4ff52a94e18beb07f651c9652bcc84612d434f33d20838775904c1a3
+Description: ESPHome package lib_dp83848
+
+Package: lib-enc28j60
+Version: 0+fc032ee6
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 20480
+ESPHome-PSRAM: 20780
+ESPHome-IRAM: 0
+Filename: lib-enc28j60_0+fc032ee6_esp32p4.ipk
+Size: 9236
+SHA256sum: df073f9d59cda3f3f4034696a284cbe324c45f70626d4b1dc6c82c80e3154585
+Description: ESPHome package lib_enc28j60
+
+Package: lib-esp-cam-sensor
+Version: 0+3055a252
+Depends: lib-espressif--esp-sccb
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 24576
+ESPHome-PSRAM: 21136
+ESPHome-IRAM: 0
+Filename: lib-esp-cam-sensor_0+3055a252_esp32p4.ipk
+Size: 10418
+SHA256sum: 9c0fef39536f34db993e296049950e02f74bfe426495bdf89867e3a020ade08d
+Description: ESPHome package lib_esp_cam_sensor
+
+Package: lib-esp-driver-cam
+Version: 0+fa2b48aa
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4256
+ESPHome-IRAM: 0
+Filename: lib-esp-driver-cam_0+fa2b48aa_esp32p4.ipk
+Size: 1466
+SHA256sum: 9619d1f56c4a52e30ff91c31ac627d946752b8079b212d4bbb3ca26953caf6d6
+Description: Library esp_driver_cam
+
+Package: lib-esp-driver-isp
+Version: 0+1741a9c1
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8408
+ESPHome-IRAM: 0
+Filename: lib-esp-driver-isp_0+1741a9c1_esp32p4.ipk
+Size: 4214
+SHA256sum: 70a9c6433540c2cc88ae0fe128d25c868a57b7c7993495d1229f13d6c1e5f04c
+Description: Library esp_driver_isp
+
+Package: lib-esp-hal-usb
+Version: 0+0a34f6cb
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8456
+ESPHome-IRAM: 0
+Filename: lib-esp-hal-usb_0+0a34f6cb_esp32p4.ipk
+Size: 4824
+SHA256sum: a88c091cd84942dccb10e247ff0b507a2a98e165aea0ea3bb99dd91140f8c0b6
+Description: Library esp_hal_usb
+
+Package: lib-esp-hw-support
+Version: 0+0a776c9e
+Depends: lib-esp-hal-usb
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8452
+ESPHome-IRAM: 0
+Filename: lib-esp-hw-support_0+0a776c9e_esp32p4.ipk
+Size: 3934
+SHA256sum: 57ac4a99ee1b8831c92a65a4484014f27cbb8b01b12524280c8d06c135c6c052
+Description: Library esp_hw_support
+
+Package: lib-esp-lcd
+Version: 0+982ea435
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8416
+ESPHome-IRAM: 0
+Filename: lib-esp-lcd_0+982ea435_esp32p4.ipk
+Size: 3546
+SHA256sum: 58c67b50abd37fcde15e5983cefa43ce24a6e5d71ab1d7e23e79e042b533408a
+Description: Library esp_lcd
+
+Package: lib-esp-libc
+Version: 0+bcf2f92b
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4260
+ESPHome-IRAM: 0
+Filename: lib-esp-libc_0+bcf2f92b_esp32p4.ipk
+Size: 1092
+SHA256sum: 6f334bb83cb4df5c57b9209da4b8851530292fc77214286b4acfaa285ee29a19
+Description: Library esp_libc
+
+Package: lib-esp-micro-speech-fe
+Version: 0+c47ee006
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 16384
+ESPHome-PSRAM: 16668
+ESPHome-IRAM: 0
+Filename: lib-esp-micro-speech-fe_0+c47ee006_esp32p4.ipk
+Size: 10074
+SHA256sum: f25c2edef8836c9226486faad5d32912ca2bc1cd686c9feaba2ce5c2ecf34ea6
+Description: ESPHome package lib_esp_micro_speech_fe
+
+Package: lib-esp-nn
+Version: 0+4c8c20f7
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 57344
+ESPHome-PSRAM: 57672
+ESPHome-IRAM: 0
+Filename: lib-esp-nn_0+4c8c20f7_esp32p4.ipk
+Size: 42112
+SHA256sum: 800b89d5c86c274b4401afbfbd8f8b40f28e83f426e20a8dc5edd6378e647cf6
+Description: ESPHome package lib_esp_nn
+
+Package: lib-esp-tflite-micro
+Version: 0+70604d54
+Depends: lib-esp-nn
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 778240
+ESPHome-PSRAM: 788340
+ESPHome-IRAM: 0
+Filename: lib-esp-tflite-micro_0+70604d54_esp32p4.ipk
+Size: 426478
+SHA256sum: 8f54d14d9fbe28343fab80bb91aa20905aeb178fa306259fa88c6c663c5a0b81
+Description: ESPHome package lib_esp_tflite_micro
+
+Package: lib-esp-video
+Version: 0+87d1fbf1
+Depends: lib-esp-driver-cam, lib-esp-driver-isp, lib-espressif--esp-ipa, lib-esp-cam-sensor
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 86016
+ESPHome-PSRAM: 88072
+ESPHome-IRAM: 0
+Filename: lib-esp-video_0+87d1fbf1_esp32p4.ipk
+Size: 40912
+SHA256sum: 9ed7600eb7c891efaaa623720633ba3095dd3197acef4225341d525145ec21a6
+Description: ESPHome package lib_esp_video
+
+Package: lib-espressif--esp-h264
+Version: 0+179650d6
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 20480
+ESPHome-PSRAM: 20728
+ESPHome-IRAM: 0
+Filename: lib-espressif--esp-h264_0+179650d6_esp32p4.ipk
+Size: 11598
+SHA256sum: 6edb97de946aab4011462562b2c9a132ce6b188d3c6168bf855c34264f384754
+Description: Library espressif__esp_h264
+
+Package: lib-espressif--esp-ipa
+Version: 0+0dc7e5ee
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4532
+ESPHome-IRAM: 0
+Filename: lib-espressif--esp-ipa_0+0dc7e5ee_esp32p4.ipk
+Size: 1460
+SHA256sum: 25ac8ae7c23afb33a49ad382e20363f0e96882ae32a712a87c15548cd64594ef
+Description: Library espressif__esp_ipa
+
+Package: lib-espressif--esp-sccb
+Version: 0+fb0957cc
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4256
+ESPHome-IRAM: 0
+Filename: lib-espressif--esp-sccb_0+fb0957cc_esp32p4.ipk
+Size: 1446
+SHA256sum: 2e3670e59c0ad3c8646e5fef2ef0e5b3e32f0be658d0a3b0cfa3d3af9973a85c
+Description: Library espressif__esp_sccb_intf
+
+Package: lib-ip101
+Version: 0+d515e2ce
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4296
+ESPHome-IRAM: 0
+Filename: lib-ip101_0+d515e2ce_esp32p4.ipk
+Size: 2106
+SHA256sum: 3cd637158a0e631e8b4f0e73ad1d373f182736343504d3a8c96dbbd72a855fc8
+Description: ESPHome package lib_ip101
+
+Package: lib-ksz80xx
+Version: 0+5c517a7e
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4296
+ESPHome-IRAM: 0
+Filename: lib-ksz80xx_0+5c517a7e_esp32p4.ipk
+Size: 2330
+SHA256sum: 86e9f57ef14fef78d4bc6fb5f5e8548e7e6a913f2170f98cb5ac84bffb783634
+Description: ESPHome package lib_ksz80xx
+
+Package: lib-ksz8851snl
+Version: 0+9273b4da
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 20480
+ESPHome-PSRAM: 20808
+ESPHome-IRAM: 0
+Filename: lib-ksz8851snl_0+9273b4da_esp32p4.ipk
+Size: 9232
+SHA256sum: fd529462eef2633d8b60abfc9252e781b2a0b275e9ddc803d48311771d828a17
+Description: ESPHome package lib_ksz8851snl
+
+Package: lib-lan867x
+Version: 0+8d253727
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4268
+ESPHome-IRAM: 0
+Filename: lib-lan867x_0+8d253727_esp32p4.ipk
+Size: 1056
+SHA256sum: 522177496a938f5fc777dba70b6b62eee199ccf1019c91a961650c3e4583c5f7
+Description: ESPHome package lib_lan867x
+
+Package: lib-lan87xx
+Version: 0+898b42f0
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4312
+ESPHome-IRAM: 0
+Filename: lib-lan87xx_0+898b42f0_esp32p4.ipk
+Size: 2612
+SHA256sum: 4f609245c5885b5a80e156075b94d6c4ba6e66511a2279ea60b2f2d71eed9fbe
+Description: ESPHome package lib_lan87xx
+
+Package: lib-lvgl-env
+Version: 0+72b9d181
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4296
+ESPHome-IRAM: 0
+Filename: lib-lvgl-env_0+72b9d181_esp32p4.ipk
+Size: 1524
+SHA256sum: 69f8768033f9c4ae42ac00eb09f937dff11e9338952f05cb6536021495cda45c
+Description: ESPHome package lib_lvgl_env
+
+Package: lib-lvgl
+Version: 0+6b96a8be
+Depends: lib-lvgl-env
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 425984
+ESPHome-PSRAM: 426028
+ESPHome-IRAM: 0
+Filename: lib-lvgl_0+6b96a8be_esp32p4.ipk
+Size: 241890
+SHA256sum: a2f52655931be87c5e5550ec92deae5a690a08421f417b2b6bc8c5fc6e3cc536
+Description: ESPHome package lib_lvgl
+
+Package: lib-micro-flac
+Version: 0+3f3bccda
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 102400
+ESPHome-PSRAM: 102724
+ESPHome-IRAM: 0
+Filename: lib-micro-flac_0+3f3bccda_esp32p4.ipk
+Size: 68194
+SHA256sum: 56ae0eafc84c59949139156ca33761a0c2224080be58e09de4316f0747e85a64
+Description: ESPHome package lib_micro_flac
+
+Package: lib-micro-mp3
+Version: 0+fe859d68
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 45056
+ESPHome-PSRAM: 45412
+ESPHome-IRAM: 0
+Filename: lib-micro-mp3_0+fe859d68_esp32p4.ipk
+Size: 28778
+SHA256sum: 7764e67afae3d1d7e0851c90477ffd8d25ce92bc310f0e4e3d27f2d148d9d7ea
+Description: ESPHome package lib_micro_mp3
+
+Package: lib-micro-wav
+Version: 0+bc01d9c1
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4280
+ESPHome-IRAM: 0
+Filename: lib-micro-wav_0+bc01d9c1_esp32p4.ipk
+Size: 2752
+SHA256sum: 016594ec34a00e728eb0258fb3e9f3e2943d5ed55d6800b985e3e08606c056b0
+Description: ESPHome package lib_micro_wav
+
+Package: lib-mqtt
+Version: 0+d7e447f1
+Depends: lib-tcp-transport
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 28672
+ESPHome-PSRAM: 29168
+ESPHome-IRAM: 0
+Filename: lib-mqtt_0+d7e447f1_esp32p4.ipk
+Size: 15220
+SHA256sum: 04e31f41f5382e619441559ec29061a2fe61a34fd2febf8881a5a6b9fd82cb07
+Description: ESPHome package lib_mqtt
+
+Package: lib-multipart-parser
+Version: 0+f1ee0077
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4280
+ESPHome-IRAM: 0
+Filename: lib-multipart-parser_0+f1ee0077_esp32p4.ipk
+Size: 1888
+SHA256sum: 2fb396bfb0a650f62719c9343c43736336ee12251df3f19764fd91c75baec37f
+Description: ESPHome package lib_multipart_parser
+
+Package: lib-pngle
+Version: 0+f71c4d02
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8380
+ESPHome-IRAM: 0
+Filename: lib-pngle_0+f71c4d02_esp32p4.ipk
+Size: 4764
+SHA256sum: 6902fc9611497be29b1d74e4beb2145813e2c298b8386ad8b3a0ec93cefbe1ed
+Description: Library pngle
+
+Package: lib-rtl8201
+Version: 0+0afc202e
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4304
+ESPHome-IRAM: 0
+Filename: lib-rtl8201_0+0afc202e_esp32p4.ipk
+Size: 2452
+SHA256sum: 38c606f871c96ce28edf28f49e57c7fe816613c7d737f6647ce3269e5c138f31
+Description: ESPHome package lib_rtl8201
+
+Package: lib-src
+Version: 0+ddcaa5f3
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 102400
+ESPHome-PSRAM: 100636
+ESPHome-IRAM: 0
+Filename: lib-src_0+ddcaa5f3_esp32p4.ipk
+Size: 55572
+SHA256sum: fceff825978d2dd6f7ab9d6598cb7af1bdc55e1d7057098579b935103b4aefd4
+Description: Library src
+
+Package: lib-tcp-transport
+Version: 0+a4f03bb3
+Depends: lib-esp-libc
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 12288
+ESPHome-PSRAM: 12596
+ESPHome-IRAM: 0
+Filename: lib-tcp-transport_0+a4f03bb3_esp32p4.ipk
+Size: 6118
+SHA256sum: fd83c522927b85c82d36889dfa5c473300b7e5eba8400463ccafa737440231b2
+Description: Library tcp_transport
+
+Package: lib-usb
+Version: 0+a3f21040
+Depends: lib-esp-hw-support
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 77824
+ESPHome-PSRAM: 78680
+ESPHome-IRAM: 0
+Filename: lib-usb_0+a3f21040_esp32p4.ipk
+Size: 43856
+SHA256sum: c6c0db77a474b8814118747e000f3c3375aca606e8cc6ddfef9f0e412a829379
+Description: ESPHome package lib_usb
+
+Package: lib-vfs
+Version: 0+7c297baf
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4404
+ESPHome-IRAM: 0
+Filename: lib-vfs_0+7c297baf_esp32p4.ipk
+Size: 3028
+SHA256sum: 6a037ba292dd3142be48645b691d57733017527dc8edaf471c5b25603009f388
+Description: Library vfs
+
+Package: lib-w5500
+Version: 0+863b6f5a
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 16384
+ESPHome-PSRAM: 16712
+ESPHome-IRAM: 0
+Filename: lib-w5500_0+863b6f5a_esp32p4.ipk
+Size: 8968
+SHA256sum: 387616b7e9420b727d0f8cef3b0ba59089d6324a104499daa40ee57bd37abc90
+Description: ESPHome package lib_w5500
+
+Package: light-mono
+Version: 0+1f1bba66
+Depends: comp-ledc, comp-monochromatic, lib-src
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8860
+ESPHome-IRAM: 0
+Filename: light-mono_0+1f1bba66_esp32p4.ipk
+Size: 5190
+SHA256sum: 25106615cf401131e587c9db3bac047bd775826ff61d8f7224dfbffcf3491901
+Description: LED (dimmable)
+
+Package: light-rgb
+Version: 0+02df2cb4
+Depends: comp-ledc, comp-rgb, lib-src
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9064
+ESPHome-IRAM: 0
+Filename: light-rgb_0+02df2cb4_esp32p4.ipk
+Size: 5572
+SHA256sum: 64744319facdf03d1698ce8cb877e2160b658a24bc8e86d3008269c839743061
+Description: RGB LED
+
+Package: light-rgbw
+Version: 0+2f52619e
+Depends: comp-ledc, comp-rgbw, lib-src
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9176
+ESPHome-IRAM: 0
+Filename: light-rgbw_0+2f52619e_esp32p4.ipk
+Size: 6026
+SHA256sum: 0fdbdd996fed728a5f16b2020ca738695081da7240d279248775781918277df1
+Description: RGBW LED
+
+Package: light-ws2812
+Version: 0+aeef7d3c
+Depends: comp-esp32-rmt-led-strip
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 12288
+ESPHome-PSRAM: 8976
+ESPHome-IRAM: 0
+Filename: light-ws2812_0+aeef7d3c_esp32p4.ipk
+Size: 6334
+SHA256sum: 9a7a1c9ba8a951ba454868c9bfe15e34df64733fda82198eae60e34c07b00862
+Description: LED strip (WS2812)
+
+Package: lights
+Version: 0+76ef8fe5
+Depends: ui
+Architecture: esp32p4
+Section: Apps
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 139264
+ESPHome-PSRAM: 140240
+ESPHome-IRAM: 0
+ESPHome-Features: mono=0=LED (dimmable)=light_mono;rgb=0=RGB LED=light_rgb;rgbw=0=RGBW LED=light_rgbw;ws2812=0=LED strip (WS2812)=light_ws2812
+Filename: lights_0+76ef8fe5_esp32p4.ipk
+Size: 39438
+SHA256sum: 14ba831c9c9c173ea7ab0d78b19eebaacd7e759e31a87080e557b0da2ee04356
+Description: Lights
+
+Package: log-viewer
+Version: 0+e79f6b42
+Depends: ui
+Architecture: esp32p4
+Section: Developer
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 57344
+ESPHome-PSRAM: 60632
+ESPHome-IRAM: 0
+ESPHome-Features: relay=1=Save logs to the test log folder=relay
+Filename: log-viewer_0+e79f6b42_esp32p4.ipk
+Size: 29000
+SHA256sum: 67d383fbb8673610813909ca7e6a092a3b5aa8593338f3c46980315f2d48f857
+Description: Log viewer
+
+Package: ltr390
+Version: 0+ad93b26a
+Depends: comp-ltr390
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8784
+ESPHome-IRAM: 0
+Filename: ltr390_0+ad93b26a_esp32p4.ipk
+Size: 4736
+SHA256sum: 3ae15dceb5868571b4086568525f7acb0ac8803a09591e552d9b47d858c0c447
+Description: LTR390
+
+Package: lvgl
+Version: 0+4e8efe32
+Depends: comp-font, comp-lvgl, display-dsi
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 323584
+ESPHome-PSRAM: 326140
+ESPHome-IRAM: 0
+Filename: lvgl_0+4e8efe32_esp32p4.ipk
+Size: 112004
+SHA256sum: 5ab4aa93e56089ddd9f74a28d519794e93fdf60e80bb17e7216acffd5d9584e5
+Description: LVGL
+
+Package: max44009
+Version: 0+dece6436
+Depends: comp-max44009
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8620
+ESPHome-IRAM: 0
+Filename: max44009_0+dece6436_esp32p4.ipk
+Size: 4406
+SHA256sum: b207d31a3eebacc2cc545dcef4b404966b109f914fc085e44b3acca7950784b4
+Description: MAX44009
+
+Package: media
+Version: 0+d43a21ab
+Depends: comp-media-player-controls, comp-media-player-extended-api, comp-resampler, comp-speaker, audio, ui
+Architecture: esp32p4
+Section: Apps
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 180224
+ESPHome-PSRAM: 197304
+ESPHome-IRAM: 0
+ESPHome-Features: touch=1=Touch controls=display_dsi;wav=1=WAV files=codec_wav;flac=1=FLAC=codec_flac;mp3=1=MP3=codec_mp3;opus=1=Opus=codec_opus;video=1=Video=video_player;pictures=1=Pictures=;tv=1=TV and live streams=stream_receiver,relay=video;relay=1=Home Assistant media=relay
+Filename: media_0+d43a21ab_esp32p4.ipk
+Size: 82828
+SHA256sum: 56c6abbfc3e5c0fd758c569731cf8072524395ae9ba1a0d659079119b5e6fe52
+Description: Media player
+
+Package: messenger
+Version: 0+b5cf98e8
+Depends: comp-messenger, ui
+Architecture: esp32p4
+Section: Apps
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 192512
+ESPHome-PSRAM: 206648
+ESPHome-IRAM: 0
+ESPHome-Features: camera=1=Camera=csi_camera|usb_uvc;video_call=1=Video calls==camera;audio_call=1=Audio calls=call_audio,codec_opus;voice_messages=1=Voice messages=call_audio,codec_opus;remote=1=Home Assistant (remote commands, WhatsApp)=ha_api
+Filename: messenger_0+b5cf98e8_esp32p4.ipk
+Size: 85550
+SHA256sum: 206e703f8b08a51eb1faac7d0ba7c2a7b3f48aa73510be4bcf00a4c7044f233f
+Description: Messenger
+
+Package: mic-es7210
+Version: 0+884bb587
+Depends: comp-audio-adc, comp-audio-port, comp-es7210, comp-i2s-audio, comp-microphone, audio
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9080
+ESPHome-IRAM: 0
+Filename: mic-es7210_0+884bb587_esp32p4.ipk
+Size: 5126
+SHA256sum: 048560817e145f5a8d5c9a07c678c92939e177d6545589e167805e2940841d88
+Description: Microphone ADC ES7210
+
+Package: mic-es7243
+Version: 0+37769ade
+Depends: comp-audio-adc, comp-audio-port, comp-es7243, comp-microphone, audio
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9064
+ESPHome-IRAM: 0
+Filename: mic-es7243_0+37769ade_esp32p4.ipk
+Size: 5092
+SHA256sum: 734d21a4cfd2fbda75c5ddf803876fe3bacc40b35d91d8fd02dd59cad89b9f42
+Description: Microphone ADC ES7243
+
+Package: mic-es7243e
+Version: 0+4537efd4
+Depends: comp-audio-adc, comp-audio-port, comp-es7243e, comp-i2s-audio, comp-microphone, audio
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9064
+ESPHome-IRAM: 0
+Filename: mic-es7243e_0+4537efd4_esp32p4.ipk
+Size: 5102
+SHA256sum: 4430ff21a484f5670d613518ce6104a6084b4852541bedddf2147b40ddf97911
+Description: Microphone ADC ES7243E
+
+Package: mic-i2s
+Version: 0+c1b6bc2e
+Depends: comp-audio-port, comp-i2s-audio, comp-microphone, audio
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9004
+ESPHome-IRAM: 0
+Filename: mic-i2s_0+c1b6bc2e_esp32p4.ipk
+Size: 4580
+SHA256sum: fbd0527a3a871fcd118ca957e508fc25ae389909a4310361d06047c2987f1fe8
+Description: I2S microphone
+
+Package: mic-pcm1863
+Version: 0+efc9e725
+Depends: comp-audio-adc, comp-audio-port, comp-i2s-audio, comp-microphone, comp-pcm1863, audio
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9072
+ESPHome-IRAM: 0
+Filename: mic-pcm1863_0+efc9e725_esp32p4.ipk
+Size: 5282
+SHA256sum: e02a10c978ffa11550abf6267a2e27615c52275dedc8d29387173f155c5a37da
+Description: Microphone ADC PCM1863
+
+Package: mic-pdm
+Version: 0+02131f29
+Depends: comp-audio-port, comp-i2s-audio, comp-microphone, audio
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9004
+ESPHome-IRAM: 0
+Filename: mic-pdm_0+02131f29_esp32p4.ipk
+Size: 4536
+SHA256sum: a21d65e2f9de9acaf5230950e4905bed6cfa9887fbf01695541880c258265f42
+Description: PDM microphone
+
+Package: mpu6050
+Version: 0+305f6978
+Depends: comp-mpu6050
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 12288
+ESPHome-PSRAM: 13428
+ESPHome-IRAM: 0
+Filename: mpu6050_0+305f6978_esp32p4.ipk
+Size: 5822
+SHA256sum: 22797f3defece40c6a9b3dc973ecdac9f7af34e862b00fa3b06b8f5cc0f1c301
+Description: MPU6050
+
+Package: mqtt
+Version: 0+d7ee3313
+Depends: api-core, network-services, lib-mqtt, lib-src
+Architecture: esp32p4
+Section: Services
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 110592
+ESPHome-PSRAM: 113368
+ESPHome-IRAM: 0
+ESPHome-Features: tls=0=TLS certificates from the certificate store=cert_store
+Filename: mqtt_0+d7ee3313_esp32p4.ipk
+Size: 55722
+SHA256sum: 6fd1b7263b417facd3605449227d567861a50257857245724d3800ee66d94503
+Description: MQTT
+
+Package: network-services-ui
+Version: 0+09e0318f
+Depends: network-services, ui
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 135168
+ESPHome-PSRAM: 142232
+ESPHome-IRAM: 0
+ESPHome-Features: tls=0=Certificates for FTPS=cert_store_ui
+Filename: network-services-ui_0+09e0318f_esp32p4.ipk
+Size: 54354
+SHA256sum: f1fd4fe21bc4969742426ac46d6486357df6b1679c4d47e1a7825cbd61decdfa
+Description: Network services settings pages
+
+Package: network-services
+Version: 0+62c0ce6b
+Depends: comp-network-services
+Architecture: esp32p4
+Section: Apps
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4296
+ESPHome-IRAM: 0
+ESPHome-Features: ui=1=Settings pages=network_services_ui
+Filename: network-services_0+62c0ce6b_esp32p4.ipk
+Size: 2158
+SHA256sum: e8c3ef1b2e80e5ebdb3de74260403496824711472dc012b02b0d153eb82881c7
+Description: Network services
+
+Package: network-shares-ui
+Version: 0+7f3496c2
+Depends: network-shares, ui
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 114688
+ESPHome-PSRAM: 116740
+ESPHome-IRAM: 0
+ESPHome-Features: tls=0=Certificates for FTPS / S3 shares=cert_store_ui
+Filename: network-shares-ui_0+7f3496c2_esp32p4.ipk
+Size: 43890
+SHA256sum: db6e0c2bdab1671f2eee74a767826bc3e3de0ee23ab4d99d1582216f9c4b5521
+Description: Network shares settings page
+
+Package: network-shares
+Version: 0+3b1107ba
+Depends: comp-network-shares
+Architecture: esp32p4
+Section: Apps
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4384
+ESPHome-IRAM: 0
+ESPHome-Features: ui=1=Settings page=network_shares_ui
+Filename: network-shares_0+3b1107ba_esp32p4.ipk
+Size: 2528
+SHA256sum: 6c8cea0c14302bf1246cd460532e59252bac1f201431d06d875d984397c999d1
+Description: Network shares
+
+Package: nfs-client
+Version: 0+2d1de420
+Depends: comp-nfs-client, network-shares
+Architecture: esp32p4
+Section: Services
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4316
+ESPHome-IRAM: 0
+Filename: nfs-client_0+2d1de420_esp32p4.ipk
+Size: 2342
+SHA256sum: 2b18d0e6361a8264b20da1dfd4f0b7409f520b01325aa8d64673dc51b9b8cf8d
+Description: NFS client
+
+Package: pulse-counter
+Version: 0+0a832779
+Depends: comp-pulse-counter
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8668
+ESPHome-IRAM: 0
+Filename: pulse-counter_0+0a832779_esp32p4.ipk
+Size: 4598
+SHA256sum: 1e9e88716b5690ea9f364799af00282605138e7ff98a5efefdb586124e83c64f
+Description: Pulse counter
+
+Package: qmc5883l
+Version: 0+cd468e03
+Depends: comp-qmc5883l
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 9012
+ESPHome-IRAM: 0
+Filename: qmc5883l_0+cd468e03_esp32p4.ipk
+Size: 5078
+SHA256sum: 5d69851d636a56f0ad25a46a24d12967b7d9e441cc22cd3799cff29d757d5d79
+Description: QMC5883L
+
+Package: relay
+Version: 0+3cce6a3a
+Depends: comp-relay-link, comp-template, ha-api
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 122880
+ESPHome-PSRAM: 128252
+ESPHome-IRAM: 0
+ESPHome-Features: ui=1=Settings page and tests=ui
+Filename: relay_0+3cce6a3a_esp32p4.ipk
+Size: 52274
+SHA256sum: 7c291229e9279df77a4ca7b2ddfed6d65d4c4d5ff4e10d2731d58aa47ca2f692
+Description: Media Relay
+
+Package: remote-desktop
+Version: 0+6ada32f4
+Depends: comp-browser, comp-resampler, ui
+Architecture: esp32p4
+Section: Apps
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 147456
+ESPHome-PSRAM: 163196
+ESPHome-IRAM: 0
+ESPHome-Features: touch=1=Touch input=display_dsi;sound=1=Sound=audio;bluetooth=1=Bluetooth keyboards and mice=bluetooth;vnc=1=VNC=vnc;spice=1=SPICE=spice
+Filename: remote-desktop_0+6ada32f4_esp32p4.ipk
+Size: 62010
+SHA256sum: 5f481e83ccbb7474336ac464cf0de0ef495b77203316458e801ed58b9ec9f81e
+Description: Remote-Desktop
+
+Package: rtsp-server
+Version: 0+839f6ec1
+Depends: comp-rtsp-server, comp-template, network-services, csi-camera|usb-uvc
+Architecture: esp32p4
+Section: Services
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 12288
+ESPHome-PSRAM: 14872
+ESPHome-IRAM: 0
+Filename: rtsp-server_0+839f6ec1_esp32p4.ipk
+Size: 6424
+SHA256sum: d916323208aedf30e1eb70b333bff6ccfe2468cd3fd6b7bbd93758f711efdf71
+Description: RTSP server
+
+Package: s3-client
+Version: 0+86a66293
+Depends: comp-s3-client, network-shares
+Architecture: esp32p4
+Section: Services
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4340
+ESPHome-IRAM: 0
+ESPHome-Features: tls=0=TLS certificates from the certificate store=cert_store
+Filename: s3-client_0+86a66293_esp32p4.ipk
+Size: 2842
+SHA256sum: 25c22be7337f0e28044ed227f38f40050d3aa91b0bc4564c13a5c16fa8f9cbab
+Description: S3 bucket
+
+Package: scd4x
+Version: 0+5d9cc74a
+Depends: comp-scd4x
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8904
+ESPHome-IRAM: 0
+Filename: scd4x_0+5d9cc74a_esp32p4.ipk
+Size: 5304
+SHA256sum: aab229bfc3ca82871ecdb7582c1a80b14a3fa116d6f00ff574731534f0e83db9
+Description: SCD4x CO2
+
+Package: screen-capture
+Version: 0+9fd9b71e
+Depends: comp-script, capture, lvgl
+Architecture: esp32p4
+Section: Apps
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 61440
+ESPHome-PSRAM: 64480
+ESPHome-IRAM: 0
+ESPHome-Features: ui=1=Settings page=ui
+Filename: screen-capture_0+9fd9b71e_esp32p4.ipk
+Size: 27650
+SHA256sum: 62456f84729ce2f899a025b07ca8d45cd85404f5abff8862216f453451b92799
+Description: Screen capture
+
+Package: sd-storage-ui
+Version: 0+eeee9a53
+Depends: sd-storage, ui
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 28672
+ESPHome-PSRAM: 31704
+ESPHome-IRAM: 0
+Filename: sd-storage-ui_0+eeee9a53_esp32p4.ipk
+Size: 15580
+SHA256sum: 19b562d29687d3a172050aaa7d9176489b626f31d67de0992d680f7cd5bdd4c5
+Description: SD card settings page
+
+Package: sd-storage
+Version: 0+d4b1a871
+Depends: comp-sd-storage
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 12508
+ESPHome-IRAM: 0
+ESPHome-Features: ui=1=Settings page=sd_storage_ui
+Filename: sd-storage_0+d4b1a871_esp32p4.ipk
+Size: 5174
+SHA256sum: babe10a0b3341ccfe1742cf846bc36ae84f61ff7017e5c2733baeb12531e6e9d
+Description: SD card
+
+Package: serial-forward-commands
+Version: 0+56c9a4d2
+Architecture: esp32p4
+Section: Developer
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 20480
+ESPHome-PSRAM: 17508
+ESPHome-IRAM: 0
+Filename: serial-forward-commands_0+56c9a4d2_esp32p4.ipk
+Size: 10854
+SHA256sum: 07aae6069f944f67f41451b2ff9bb644b126aca52c2d9e3bfb29739d965cf4a0
+Description: Serial port commands
+
+Package: serial-forwards
+Version: 0+381b8325
+Architecture: esp32p4
+Section: Developer
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4500
+ESPHome-IRAM: 0
+ESPHome-Features: ui=1=Serial ports settings page=ui
+Filename: serial-forwards_0+381b8325_esp32p4.ipk
+Size: 3270
+SHA256sum: b5c4de205764766468c72f73ac86384bdb0f2a77039382c7e49a0dc4ecb7b2ba
+Description: Serial port forwards
+
+Package: sgp30
+Version: 0+90c1226b
+Depends: comp-sgp30
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8820
+ESPHome-IRAM: 0
+Filename: sgp30_0+90c1226b_esp32p4.ipk
+Size: 4828
+SHA256sum: d9d5388e32c6f3b409492f8257e81c50add95dfd6fee564f1bec7dd7b786a4a4
+Description: SGP30
+
+Package: sgp4x
+Version: 0+6ba3a0d9
+Depends: comp-sgp4x
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8812
+ESPHome-IRAM: 0
+Filename: sgp4x_0+6ba3a0d9_esp32p4.ipk
+Size: 4620
+SHA256sum: 66fb49779fc98f23a15b521f48fb3a4afa37b8313aab92dd204a21fde10be00f
+Description: SGP4x
+
+Package: sht3xd
+Version: 0+1a509620
+Depends: comp-sht3xd
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8772
+ESPHome-IRAM: 0
+Filename: sht3xd_0+1a509620_esp32p4.ipk
+Size: 4730
+SHA256sum: cee54c1e3cb928f354054ac66ac80e70ff3423a39ab610dce212715eabd518a1
+Description: SHT3x
+
+Package: sht4x
+Version: 0+b38f6520
+Depends: comp-sht4x
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8804
+ESPHome-IRAM: 0
+Filename: sht4x_0+b38f6520_esp32p4.ipk
+Size: 4792
+SHA256sum: cad52fba6decb610c86350c070c001aa5c7c6b7323ec31a015625ff3cdf2f48a
+Description: SHT4x
+
+Package: sip-phone
+Version: 0+2a5d7888
+Depends: comp-sip-phone, call-audio, ui
+Architecture: esp32p4
+Section: Apps
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 229376
+ESPHome-PSRAM: 262996
+ESPHome-IRAM: 0
+ESPHome-Features: opus=1=Opus calls=codec_opus
+Filename: sip-phone_0+2a5d7888_esp32p4.ipk
+Size: 79310
+SHA256sum: f14bfa79c6e7c04d7a0c9c09f5c843235170e5020e42b01c1df8eeb3fe0e1e50
+Description: Phone
+
+Package: spi-ethernet-ui
+Version: 0+b992d83b
+Depends: spi-ethernet, ui
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 20480
+ESPHome-PSRAM: 18164
+ESPHome-IRAM: 0
+Filename: spi-ethernet-ui_0+b992d83b_esp32p4.ipk
+Size: 9556
+SHA256sum: 42f1856d7e061f5a054b7e9d007c4d1140fdaa7c56c6505cec3c4620e31c71fb
+Description: SPI Ethernet settings page
+
+Package: spi-ethernet
+Version: 0+01756d64
+Depends: comp-spi-ethernet
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8528
+ESPHome-IRAM: 0
+ESPHome-Features: ui=1=Settings page=spi_ethernet_ui
+Filename: spi-ethernet_0+01756d64_esp32p4.ipk
+Size: 3496
+SHA256sum: f5d3fda6f6a6b0f8aa97e59aa2323644899a45eeaa89da2ae3673440cdc9a41e
+Description: SPI Ethernet
+
+Package: spice
+Version: 0+4dfefbfb
+Depends: ui
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4440
+ESPHome-IRAM: 0
+Filename: spice_0+4dfefbfb_esp32p4.ipk
+Size: 2478
+SHA256sum: e6bbb5fa6ee043af89b601058033635c9d3964024eee9fc4f9834eba098451b1
+Description: SPICE
+
+Package: storage-i2c-eeprom
+Version: 0+06041e34
+Depends: lib-src
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4948
+ESPHome-IRAM: 0
+Filename: storage-i2c-eeprom_0+06041e34_esp32p4.ipk
+Size: 3356
+SHA256sum: 2fc4a6c0b1ec25723f981e33e54fd73d2a42c0d5d10570444f0a97d97255a75d
+Description: I2C EEPROM storage
+
+Package: storage-i2c-fram
+Version: 0+0f789726
+Depends: lib-src
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4948
+ESPHome-IRAM: 0
+Filename: storage-i2c-fram_0+0f789726_esp32p4.ipk
+Size: 3368
+SHA256sum: 0274c8f79ed802c6eed78201efe5abffb8610954f3dd42dfd64bc8c80b328680
+Description: I2C FRAM storage
+
+Package: storage-onewire-eeprom
+Version: 0+47e3b5f0
+Depends: lib-src
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4976
+ESPHome-IRAM: 0
+Filename: storage-onewire-eeprom_0+47e3b5f0_esp32p4.ipk
+Size: 3384
+SHA256sum: 4841dd20b417640aaeb527060b6fae38b2c098edafe9e068df877034cac2038c
+Description: 1-Wire EEPROM storage
+
+Package: stream-receiver
+Version: 0+2147cea4
+Depends: comp-stream-receiver, lvgl
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 12288
+ESPHome-PSRAM: 9700
+ESPHome-IRAM: 0
+ESPHome-Features: touch=1=Touch=display_dsi;avi=1=AVI streams (videos, TV channels)=video_player
+Filename: stream-receiver_0+2147cea4_esp32p4.ipk
+Size: 5842
+SHA256sum: eee5de30307b6f9b72198c2a4e13224dcc4dde1ad9c25e9bd1764b98d5503c84
+Description: Stream receiver
+
+Package: tmp102
+Version: 0+4c1454e5
+Depends: comp-tmp102
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8620
+ESPHome-IRAM: 0
+Filename: tmp102_0+4c1454e5_esp32p4.ipk
+Size: 4290
+SHA256sum: d6c37bc2a5ae8aa2bc0ba64b82536950ddebce705d196c11c35abb6fab394083
+Description: TMP102
+
+Package: tsl2561
+Version: 0+e11a162c
+Depends: comp-tsl2561
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8632
+ESPHome-IRAM: 0
+Filename: tsl2561_0+e11a162c_esp32p4.ipk
+Size: 4470
+SHA256sum: b135b17bc7f7e6a7fb5a36601406b5aa5a4d8103f5155824b8f0902a7c58c554
+Description: TSL2561
+
+Package: ui-layout-big
+Version: 0+f0a5207e
+Depends: lvgl
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4536
+ESPHome-IRAM: 0
+Filename: ui-layout-big_0+f0a5207e_esp32p4.ipk
+Size: 2624
+SHA256sum: ff33c599f6c13161c9a23e2b01cd0ec6d493eb07667f4e554c0326f8649df832
+Description: UI layout big
+
+Package: ui-layout-medium
+Version: 0+79b295c9
+Depends: lvgl
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4536
+ESPHome-IRAM: 0
+Filename: ui-layout-medium_0+79b295c9_esp32p4.ipk
+Size: 2630
+SHA256sum: 2c83fc68523bad3226a026a0512ac0ab5948970b7337883645d35ec8744bd682
+Description: UI layout medium
+
+Package: ui-layout-small
+Version: 0+da9f6c24
+Depends: lvgl
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4536
+ESPHome-IRAM: 0
+Filename: ui-layout-small_0+da9f6c24_esp32p4.ipk
+Size: 2620
+SHA256sum: 1d16f55b29d90ed22aeace23082901670987c553d0b0a4b697117bf8bccf96dd
+Description: UI layout small
+
+Package: ui
+Version: 0+1803ea09
+Depends: comp-interval, comp-online-image, comp-runtime-language, comp-script, comp-template, lvgl, ui-layout-small|ui-layout-medium|ui-layout-big
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 1388544
+ESPHome-PSRAM: 1450872
+ESPHome-IRAM: 0
+ESPHome-Features: c6=1=Coprocessor firmware=esp32_hosted
+Filename: ui_0+1803ea09_esp32p4.ipk
+Size: 521528
+SHA256sum: df1aeb141606c196ccaab74cf1f87cf8a1f369bc6de5751c6dd49f043a5eb4f2
+Description: User interface
+
+Package: usb-audio
+Version: 0+00678bfb
+Depends: comp-usb-audio, comp-template, usb-host, audio
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 20480
+ESPHome-PSRAM: 24560
+ESPHome-IRAM: 0
+Filename: usb-audio_0+00678bfb_esp32p4.ipk
+Size: 10514
+SHA256sum: 91e014f2f32e9cb0997224c6278517a1b5768d0648781659fa6a3f58c93f84bb
+Description: USB audio
+
+Package: usb-bluetooth
+Version: 0+cd1d1390
+Depends: comp-usb-bluetooth, usb-host, bluetooth
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 13124
+ESPHome-IRAM: 0
+Filename: usb-bluetooth_0+cd1d1390_esp32p4.ipk
+Size: 4014
+SHA256sum: 19a712caeea151ff582366be123909574eee65d99a560db6062e90e588d25015
+Description: USB Bluetooth dongle
+
+Package: usb-cdrom
+Version: 0+c02f7b64
+Depends: comp-usb-cdrom, usb-storage
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4676
+ESPHome-IRAM: 0
+Filename: usb-cdrom_0+c02f7b64_esp32p4.ipk
+Size: 3100
+SHA256sum: e67b1d9ad3d5e153e2d3b81c1d6f6bd1e78de798ecb355725e17942d9921fddf
+Description: USB CD-ROM
+
+Package: usb-ethernet
+Version: 0+9b7a3950
+Depends: comp-usb-ethernet, usb-host
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 12288
+ESPHome-PSRAM: 15884
+ESPHome-IRAM: 0
+Filename: usb-ethernet_0+9b7a3950_esp32p4.ipk
+Size: 7046
+SHA256sum: 3fc140bf2d6e9b802405ed0fe6ecb77c9d304cc717a1c4e4316dfd928c4d2d78
+Description: USB Ethernet
+
+Package: usb-hid
+Version: 0+f91bfb87
+Depends: comp-usb-hid, usb-host
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 12288
+ESPHome-PSRAM: 16196
+ESPHome-IRAM: 0
+ESPHome-Features: keyboard_layouts=1=Keyboard layouts=keyboard_layouts
+Filename: usb-hid_0+f91bfb87_esp32p4.ipk
+Size: 7056
+SHA256sum: cb4aee935e0ebf6feffca04e5645fd4d98216022692d16223a494b97d9e22474
+Description: USB keyboards and gamepads
+
+Package: usb-host
+Version: 0+5fb6da3d
+Depends: comp-usb-host
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 12288
+ESPHome-PSRAM: 9424
+ESPHome-IRAM: 0
+Filename: usb-host_0+5fb6da3d_esp32p4.ipk
+Size: 6372
+SHA256sum: f4f1b844201690c7f7a09e8036b78f0e561a4abce00530f2e2756a15e713c488
+Description: USB host
+
+Package: usb-storage
+Version: 0+a886ae00
+Depends: comp-usb-storage, usb-host
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 11184
+ESPHome-IRAM: 0
+Filename: usb-storage_0+a886ae00_esp32p4.ipk
+Size: 4086
+SHA256sum: d86274c897e23120eb1919e6e6fac6805fb3b2c504442915083d7362b1662e0b
+Description: USB storage
+
+Package: usb-uart-ch34x
+Version: 0+89c3b021
+Depends: comp-usb-uart-ch34x, usb-uart
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4384
+ESPHome-IRAM: 0
+Filename: usb-uart-ch34x_0+89c3b021_esp32p4.ipk
+Size: 2648
+SHA256sum: 62531cf8cae98e6bb5fda82ab7ad7edc0094d7ad15fc6c40e4af9cbecbe9b4a3
+Description: USB serial CH34x
+
+Package: usb-uart-ch934x
+Version: 0+0c1449f5
+Depends: comp-usb-uart-ch934x, usb-uart
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4384
+ESPHome-IRAM: 0
+Filename: usb-uart-ch934x_0+0c1449f5_esp32p4.ipk
+Size: 2656
+SHA256sum: f2defa66cd2d6933f82c3c852ef9126475b696103fcc04585ac103332ab8345d
+Description: USB serial CH934x
+
+Package: usb-uart-cp210x
+Version: 0+3bc52953
+Depends: comp-usb-uart-cp210x, usb-uart
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4384
+ESPHome-IRAM: 0
+Filename: usb-uart-cp210x_0+3bc52953_esp32p4.ipk
+Size: 2654
+SHA256sum: ef1ac301f5ddeefe49bf244101029876a30fc43737a70201c4513c275189fd9c
+Description: USB serial CP210x
+
+Package: usb-uart-ft23xx
+Version: 0+a52a51ae
+Depends: comp-usb-uart-ft23xx, usb-uart
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4384
+ESPHome-IRAM: 0
+Filename: usb-uart-ft23xx_0+a52a51ae_esp32p4.ipk
+Size: 2658
+SHA256sum: d2afe33b35c3e2f3ee8e29f7d856aef52eda18ebf52380483b532f7f48e10228
+Description: USB serial FTDI
+
+Package: usb-uart-pl2303
+Version: 0+28053a50
+Depends: comp-usb-uart-pl2303, usb-uart
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4384
+ESPHome-IRAM: 0
+Filename: usb-uart-pl2303_0+28053a50_esp32p4.ipk
+Size: 2660
+SHA256sum: e24375e48f79a0fa370e5d558576f0f74d74e9738df93b61c01c603acc7fe6a0
+Description: USB serial PL2303
+
+Package: usb-uart
+Version: 0+b18a5e41
+Depends: comp-usb-uart, usb-host
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 11448
+ESPHome-IRAM: 0
+Filename: usb-uart_0+b18a5e41_esp32p4.ipk
+Size: 4806
+SHA256sum: d0a263dd00f1d239f345855665670dcbed7bf9880c71b5759a5aeca326859643
+Description: USB serial
+
+Package: usb-uvc
+Version: 0+9549a4a9
+Depends: comp-usb-uvc, usb-host
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 11256
+ESPHome-IRAM: 0
+ESPHome-Features: lvgl=1=Preview on the screen=lvgl
+Filename: usb-uvc_0+9549a4a9_esp32p4.ipk
+Size: 4668
+SHA256sum: 76a5ae0dba82ed080c00ddb59b08300620c899fafd51838ba8a9f3f70d1f9cf0
+Description: USB camera
+
+Package: usb-wifi-ui
+Version: 0+ffb87129
+Depends: usb-wifi, ui
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 20480
+ESPHome-PSRAM: 22888
+ESPHome-IRAM: 0
+Filename: usb-wifi-ui_0+ffb87129_esp32p4.ipk
+Size: 10640
+SHA256sum: 2919d4f5a4db3ac75c8698e4734cd0d3db2d3c880f6c8d16337ce18a65d06ec4
+Description: USB WiFi settings page
+
+Package: usb-wifi
+Version: 0+c4dfe3b4
+Depends: comp-usb-wifi, usb-host
+Architecture: esp32p4
+Section: Drivers
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 12288
+ESPHome-PSRAM: 16844
+ESPHome-IRAM: 0
+ESPHome-Features: ui=1=Settings page=usb_wifi_ui
+Filename: usb-wifi_0+c4dfe3b4_esp32p4.ipk
+Size: 7700
+SHA256sum: 9d7d295a7c19cc54f2d10395ddd70a19f307d48da4b163952e488306832d76b2
+Description: USB WiFi
+
+Package: veml7700
+Version: 0+c7b0ecd6
+Depends: comp-veml7700
+Architecture: esp32p4
+Section: Sensors
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8640
+ESPHome-IRAM: 0
+Filename: veml7700_0+c7b0ecd6_esp32p4.ipk
+Size: 4614
+SHA256sum: 03bde82745cafd98dfe05b54057184c1bf3ba4430dfb224fb8e3fe53362bb4fe
+Description: VEML7700
+
+Package: video-player
+Version: 0+df3ef612
+Depends: comp-avi, comp-media-player-queue, lvgl
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 12288
+ESPHome-PSRAM: 9376
+ESPHome-IRAM: 0
+Filename: video-player_0+df3ef612_esp32p4.ipk
+Size: 6006
+SHA256sum: b4f1611aa7ac21b49bdcb99264659996966483ad12f5e09c3b8a673f30528db3
+Description: Video player (AVI)
+
+Package: vnc
+Version: 0+5fe96314
+Depends: ui
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4440
+ESPHome-IRAM: 0
+Filename: vnc_0+5fe96314_esp32p4.ipk
+Size: 2476
+SHA256sum: a967cb0f789fc16dbead58668c90edce0164541d334382cd30f369f132da2de4
+Description: VNC
+
+Package: voice
+Version: 0+cea20e66
+Depends: comp-voice-assistant, comp-resampler, comp-speaker, comp-template, ha-api, codec-flac, audio
+Architecture: esp32p4
+Section: Apps
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 229376
+ESPHome-PSRAM: 235984
+ESPHome-IRAM: 0
+Filename: voice_0+cea20e66_esp32p4.ipk
+Size: 168246
+SHA256sum: fea6664972b72ebe1030f461e0782dd70c7fa564abfddc00871ca5a67668a3ce
+Description: Voice assistant
+
+Package: web-file-api
+Version: 0+501999ce
+Depends: comp-web-file-api, comp-template, web-server
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 10856
+ESPHome-IRAM: 0
+Filename: web-file-api_0+501999ce_esp32p4.ipk
+Size: 5466
+SHA256sum: a2c76f41a290858d669457035dd4b70c12053f600be78f985e0f2abc00d52684
+Description: Web file API
+
+Package: web-file-browser
+Version: 0+d85e357c
+Depends: comp-web-file-browser, web-file-api
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 94208
+ESPHome-PSRAM: 94712
+ESPHome-IRAM: 0
+Filename: web-file-browser_0+d85e357c_esp32p4.ipk
+Size: 91706
+SHA256sum: ea98b7b284fd4c77c8509a28a3da4ac489a2002359d89333103f9e4f8c3c4667
+Description: Web file browser
+
+Package: web-packages
+Version: 0+e0579639
+Depends: web-server
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 12288
+ESPHome-PSRAM: 12532
+ESPHome-IRAM: 0
+ESPHome-Features: upload=1=Upload packages (.ipk)=web_file_api
+Filename: web-packages_0+e0579639_esp32p4.ipk
+Size: 10062
+SHA256sum: 49baa6dcf0ab5dd201dc4341b0f1861cc90fe90da46a5a213f72e7aed5c29572
+Description: Web package manager
+
+Package: web-publishing
+Version: 0+6da004ab
+Depends: web-server, ha-api|mqtt
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8436
+ESPHome-IRAM: 0
+Filename: web-publishing_0+6da004ab_esp32p4.ipk
+Size: 5606
+SHA256sum: ec0b1df71c42fa4bafadfce100b692989c4a25b36bca0fb1bca5d54629bd8dc4
+Description: Web publishing settings
+
+Package: web-server
+Version: 0+e66b7b47
+Depends: comp-web-server, api-core, network-services
+Architecture: esp32p4
+Section: Services
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 32768
+ESPHome-PSRAM: 34016
+ESPHome-IRAM: 0
+ESPHome-Features: tls=0=HTTPS=cert_store
+Filename: web-server_0+e66b7b47_esp32p4.ipk
+Size: 32338
+SHA256sum: a457eab5b4d052805f1ce65fb17dc4bfd52bce617d104a1a71820e7b649a7534
+Description: Web server
+
+Package: web-settings
+Version: 0+38ab07ff
+Depends: comp-web-settings, web-server
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 8192
+ESPHome-PSRAM: 8436
+ESPHome-IRAM: 0
+Filename: web-settings_0+38ab07ff_esp32p4.ipk
+Size: 6766
+SHA256sum: 4730d1b797ad48c5632cf53ec7957555d3cf28d801a80e68b724bb499e123c41
+Description: Web settings
+
+Package: webdav
+Version: 0+6a2251ad
+Depends: comp-webdav-server, web-file-api
+Architecture: esp32p4
+Section: Services
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 4096
+ESPHome-PSRAM: 4852
+ESPHome-IRAM: 0
+Filename: webdav_0+6a2251ad_esp32p4.ipk
+Size: 2606
+SHA256sum: dff478dbb2c38177b7ec6bf07bcb00c2d2a32326902c2d998272ab550b9e9430
+Description: WebDAV
+
+Package: wifi
+Version: 0+8be5a321
+Depends: comp-wifi-info, comp-wifi-signal, esp32-hosted
+Architecture: esp32p4
+Section: Libraries
+ESPHome-ABI: 3310415428
+ESPHome-Flash: 24576
+ESPHome-PSRAM: 27268
+ESPHome-IRAM: 0
+Filename: wifi_0+8be5a321_esp32p4.ipk
+Size: 13562
+SHA256sum: e857711217ccc3830f0ce8d82faeaaddd0fd1f5d5de502303ee85a09b125b8c6
+Description: WiFi
